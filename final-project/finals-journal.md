@@ -18,12 +18,12 @@
 
 #### First Blender Prototype
 
-![Screenshot from Blender](/final-project/journalimages/ogroom.png)
+![Screenshot from Blender](journalimages/ogroom.png)
 
 Last week, I spent my class time making this rough draft of a blender scene, which is meant to mimic my very own room at home. 
 
 While I have had many ideas for this project (like the use of planet, and buildings sticking out like in the image below), I ultimately changed my mind. 
-![Reference Image](/final-project/journalimages/planet.png)
+![Reference Image](journalimages/planet.png)
 
 I find that working with the planet's overall shape would limit me a lot artistically and even possibly complicate things for me. Nonetheless, my vision for my final prototype is to create an interactive room, using webGL. While I've made a number of projects usings webGL in college for assignments, I am definitely challenging myself to see just what potential I have in creating things I find meaningful/beautiful which fit my artistic views (I mean this in a way that I often feel as if I dont translate my ideas for projects in a way that succesfully feels portfolio kind of material). 
 
@@ -31,16 +31,16 @@ I feel as though this project will be a fun yet difficult process for me, as it 
 
 #### Testing Out in P5.js
 
-![Screenshot from Blender](/final-project/journalimages/p5firstload.png)
+![Screenshot from Blender](journalimages/p5firstload.png)
 This screenshot demonstrates the aftermath of my first time loading in my blender scene using p5.js. Throughout my code, as well as my commits, it is clear that the process was definitely not an easy one. 
 
-![Screenshot from Blender](/final-project/journalimages/depth-example.png)
+![Screenshot from Blender](journalimages/depth-example.png)
 One issue that I kept coming across was this "camera clipping" sort of affect, where if I looked around the scene, certain parts of my model would no longer be drawn. It is still an issue I am trying to solve, but it reminded me of an effect that is also present when modeling in blender, using big spaces. It is called "depth", where after a certain amount of distance, parts of your model will be covered by this "gray" background.
 
-![Screenshot from Blender](/final-project/journalimages/p5loadfail.png)
+![Screenshot from Blender](journalimages/p5loadfail.png)
 In this screenshot, I tried fixing my scene as it was really dark, but failed to do so. Some of my issues lied in: lighting, modelling certain assets wrong(forgetting to recalculate normals), size and colors.
 
-![Screenshot from Blender](/final-project/journalimages/p5load1.png)
+![Screenshot from Blender](journalimages/p5load1.png)
 This screenshot is the aftermath of playing around with some of my code as well as reuploading my model a couple of times after fixing some issues.
 
 
@@ -49,30 +49,30 @@ This screenshot is the aftermath of playing around with some of my code as well 
 
 For the last few weeks, what I hadnt anticipated was how long it would take me to model the room I was gonna work in. 
 
-![Screenshot from Blender](/final-project/journalimages/room%20variations1.png)
+![Screenshot from Blender](journalimages/room%20variations1.png)
 This screenshot shows what my initial room looked like
 
-![Screenshot from Blender](/final-project/journalimages/roomvariations2.png)
+![Screenshot from Blender](journalimages/roomvariations2.png)
 I started testing out with a different look for my room, the first one felt too plain.
 
 The images below showcase how my blender file appears as a whole (seperate models to the right, room variations on the left) along with a top view of the different variations.
-![Screenshot from Blender](/final-project/journalimages/topviewvariations.png)
-![Screenshot from Blender](/final-project/journalimages/sceneview.png)
+![Screenshot from Blender](journalimages/topviewvariations.png)
+![Screenshot from Blender](journalimages/sceneview.png)
 
 The pictures below display the initial appearance of my room, which didnt not feel personal enough. (all models made personally here)
-![Screenshot from Blender](/final-project/journalimages/initialv1.png)
-![Screenshot from Blender](/final-project/journalimages/initialv2.png)
-![Screenshot from Blender](/final-project/journalimages/initialv3.png)
-![Screenshot from Blender](/final-project/journalimages/initialv4.png)
-![Screenshot from Blender](/final-project/journalimages/initialv5.png)
+![Screenshot from Blender](journalimages/initialv1.png)
+![Screenshot from Blender](journalimages/initialv2.png)
+![Screenshot from Blender](journalimages/initialv3.png)
+![Screenshot from Blender](journalimages/initialv4.png)
+![Screenshot from Blender](journalimages/initialv5.png)
 
 The images below are the most recent changes made, from a top/above view of the room.
-![Screenshot from Blender](/final-project/journalimages/aboveviewroom.png)
-![Screenshot from Blender](/final-project/journalimages/roomabove.png)
+![Screenshot from Blender](journalimages/aboveviewroom.png)
+![Screenshot from Blender](journalimages/roomabove.png)
 
 This screenshot is from different blender files where I am using models and assets that can be found [here](https://sketchfab.com/feed)
 The reason I decided to switch from my own personal models to equally combining it with free, downloadable models online is because I wanted to save as much time as possible working on my code rather than obsessing over the actual scene itself.
-![Screenshot from Blender](/final-project/journalimages/loadingassets.png)
-![Screenshot from Blender](/final-project/journalimages/loadingassets1.png)
+![Screenshot from Blender](journalimages/loadingassets.png)
+![Screenshot from Blender](journalimages/loadingassets1.png)
 
 
