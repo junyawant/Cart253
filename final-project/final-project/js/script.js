@@ -16,15 +16,22 @@
 // let objects = [] //this loads my models (individual ones)
 let room; //loading in the full room without individually imported objects yet)
 
-// function preload() {
-//     room = loadModel("assets/individualroom.obj", true);
-// }
+//Testing out textures + how they import in my scene
+let rug;
+let rugTexture; //only used if the texture doesnt show
+const USE_MANUAL_TEXTURE = false //change to true if the rug loads in white (without texture image)
+
 
 async function setup() {
     createCanvas(windowWidth, windowHeight, WEBGL);
     //await = found in loadModel() reference (REMINDER IF STUCK)
     //Essentially -> waits for the room .obj file to load, then stores it in "room"
     room = await loadModel("assets/noninteractable.obj", true);
+    rug = await loadModel("assets/rug1.obj", ".obj");
+    rugTexture = await loadImage("assets/Round_Rugs.png");
+
+
+
     //This adds some sort of "Camera clipping"
     // It sets how close and how far things can be before the camera stops drawing them
     //In blender, there is a similar setting such as "Depth" which limits how much of a model you can see within your scene before it is "covered in grey" -> easier to visualize and shown in journal
@@ -39,6 +46,7 @@ async function setup() {
 function draw() {
     background(30);
     if (!room) return; //skip drawing until the model has finished loading
+    if (!rug) return;
 
     orbitControl(); //allows me to drag, scroll, and pan around the 3D space
     ambientLight(60);
@@ -54,6 +62,12 @@ function draw() {
     noStroke();  // In this 3D view, nostroke is used to turn off the outline that p5 draws by default around every triangle of a model
     // fill(200);
     model(room);
+
+    if (USE_MANUAL_TEXTURE) {
+        texture(rugTexture)
+    }
+
+    model(rug);
 }
 
 function windowResized() {
