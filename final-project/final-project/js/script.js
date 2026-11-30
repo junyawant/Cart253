@@ -24,7 +24,7 @@ async function setup() {
     createCanvas(windowWidth, windowHeight, WEBGL);
     //await = found in loadModel() reference (REMINDER IF STUCK)
     //Essentially -> waits for the room .obj file to load, then stores it in "room"
-    room = await loadModel("assets/mainroomframe.obj", true);
+    room = await loadModel("assets/noninteractableobj.obj", true);
     //This adds some sort of "Camera clipping"
     // It sets how close and how far things can be before the camera stops drawing them
     //In blender, there is a similar setting such as "Depth" which limits how much of a model you can see within your scene before it is "covered in grey" -> easier to visualize and shown in journal
