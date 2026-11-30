@@ -125,3 +125,7 @@ This section is dedicated to my prototypes and projects for CART 253 that will b
 
 
 
+# Final Prototype
+1. [View Journal](./final-project/finals-journal.md)
+
+
