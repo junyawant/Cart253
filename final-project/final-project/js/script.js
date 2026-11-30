@@ -19,14 +19,18 @@ let room; //loading in the full room without individually imported objects yet)
 //Testing out textures + how they import in my scene
 let rug;
 let rugTexture; //only used if the texture doesnt show
-const USE_MANUAL_TEXTURE = false //change to true if the rug loads in white (without texture image)
+
 
 
 async function setup() {
     createCanvas(windowWidth, windowHeight, WEBGL);
-    //await = found in loadModel() reference (REMINDER IF STUCK)
+
+    //(REMINDER IF STUCK)
+    //await = found in loadModel() reference 
     //Essentially -> waits for the room .obj file to load, then stores it in "room"
-    room = await loadModel("assets/noninteractable.obj", true);
+
+    //IMPORTANT: (file path, file type) tells p5 what format to read to keep size + position of model
+    room = await loadModel("assets/noninteractable.obj", ".obj");
     rug = await loadModel("assets/rug1.obj", ".obj");
     rugTexture = await loadImage("assets/Round_Rugs.png");
 
@@ -62,11 +66,6 @@ function draw() {
     noStroke();  // In this 3D view, nostroke is used to turn off the outline that p5 draws by default around every triangle of a model
     // fill(200);
     model(room);
-
-    if (USE_MANUAL_TEXTURE) {
-        texture(rugTexture)
-    }
-
     model(rug);
 }
 
