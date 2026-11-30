@@ -12,9 +12,24 @@
  * OH LOOK I DIDN'T DESCRIBE SETUP!!
 */
 
-//Setting up my variables
+//NON INTERACTABLE MODELS
+//Models without texture (just color)
 // let objects = [] //this loads my models (individual ones)
-let room; //loading in the full room without individually imported objects yet)
+
+//FOR GENERAL ROOM
+let room; //blend file with just the walls, furniture, roof, floor
+let roomdetails; //blend file with decorations
+
+//FOR DECORATION
+let poster1;
+let poster1Texture;
+
+let poster2;
+let poster2Texture;
+
+let poster3;
+let poster3Texture;
+
 
 //Importing Models with textures
 //RUGS
@@ -23,7 +38,9 @@ let rug2;
 let rug3;
 let rugTexture; //only used if the texture doesnt show
 
-
+//INTERACTABLE MODELS
+let carbed;
+let skateboards;
 
 async function setup() {
     createCanvas(windowWidth, windowHeight, WEBGL);
@@ -31,13 +48,28 @@ async function setup() {
     //(REMINDER IF STUCK)
     //await = found in loadModel() reference 
     //Essentially -> waits for the room .obj file to load, then stores it in "room"
-
     //IMPORTANT: (file path, file type) tells p5 what format to read to keep size + position of model
+
+    //UNINTERACTABLE MODELS
     room = await loadModel("assets/noninteractable.obj", ".obj");
+    roomdetails = await loadModel("assets/roomdetailsnoninteract.obj", ".obj");
     rug1 = await loadModel("assets/rug1.obj", ".obj");
     rug2 = await loadModel("assets/rug2.obj", ".obj");
     rug3 = await loadModel("assets/rug3.obj", ".obj");
     rugTexture = await loadImage("assets/Round_Rugs.png");
+
+    poster1 = await loadModel("assets/poster1.obj", ".obj");
+    poster1Texture = await loadImage("assets/bleachposter.jpg");
+
+    poster2 = await loadModel("assets/poster2.obj", ".obj");
+    poster2Texture = await loadImage("assets/avatarposter.jpg");
+
+    poster3 = await loadModel("assets/poster3.obj", ".obj");
+    poster3Texture = await loadImage("assets/narutoposter.jpg");
+
+    //INTERACTABLE MODELS
+    carbed = await loadModel("assets/carbed.obj", ".obj");
+    skateboards = await loadModel("assets/skateboards.obj", ".obj");
 
 
 
@@ -58,6 +90,12 @@ function draw() {
     if (!rug1) return;
     if (!rug2) return;
     if (!rug3) return;
+    if (!roomdetails) return;
+    if (!carbed) return;
+    if (!skateboards) return;
+    if (!poster1) return;
+    if (!poster2) return;
+    if (!poster3) return;
 
     orbitControl(); //allows me to drag, scroll, and pan around the 3D space
     ambientLight(60);
@@ -71,8 +109,15 @@ function draw() {
     scale(100);
     rotateX(PI); //blender's orientation of up is p5's orientation of down, this makes it so that my room is now loaded in the wrong way (normal view of a room and not an upside down one)
     noStroke();  // In this 3D view, nostroke is used to turn off the outline that p5 draws by default around every triangle of a model
-    // fill(200);
+    
+    //LOADING MODELS
+
+    //UNINTERACTABLE 
+    //ROOM
     model(room);
+    model(roomdetails);
+
+    //FLOOR RUGS
     model(rug1);
 
     push();
@@ -84,6 +129,28 @@ function draw() {
     texture(rugTexture);
     model(rug3);
     pop();
+
+    //POSTERS
+    push();
+    texture(poster1Texture);
+    model(poster1);
+    pop();
+
+    push();
+    texture(poster2Texture);
+    model(poster2);
+    pop();
+
+    push();
+    texture(poster3Texture);
+    model(poster3);
+    pop();
+
+
+    //INTERACTABLE
+    model(carbed);
+    model(skateboards);
+
 }
 
 function windowResized() {
