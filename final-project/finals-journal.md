@@ -1,7 +1,7 @@
 ---
 ---
 
-# Erica Galvez's Final Prototype
+# Erica Galvez's Final Prototype Journal
 
 ## IDEATION
 
