@@ -16,8 +16,11 @@
 // let objects = [] //this loads my models (individual ones)
 let room; //loading in the full room without individually imported objects yet)
 
-//Testing out textures + how they import in my scene
-let rug;
+//Importing Models with textures
+//RUGS
+let rug1;
+let rug2;
+let rug3;
 let rugTexture; //only used if the texture doesnt show
 
 
@@ -31,7 +34,9 @@ async function setup() {
 
     //IMPORTANT: (file path, file type) tells p5 what format to read to keep size + position of model
     room = await loadModel("assets/noninteractable.obj", ".obj");
-    rug = await loadModel("assets/rug1.obj", ".obj");
+    rug1 = await loadModel("assets/rug1.obj", ".obj");
+    rug2 = await loadModel("assets/rug2.obj", ".obj");
+    rug3 = await loadModel("assets/rug3.obj", ".obj");
     rugTexture = await loadImage("assets/Round_Rugs.png");
 
 
@@ -50,7 +55,9 @@ async function setup() {
 function draw() {
     background(30);
     if (!room) return; //skip drawing until the model has finished loading
-    if (!rug) return;
+    if (!rug1) return;
+    if (!rug2) return;
+    if (!rug3) return;
 
     orbitControl(); //allows me to drag, scroll, and pan around the 3D space
     ambientLight(60);
@@ -66,7 +73,9 @@ function draw() {
     noStroke();  // In this 3D view, nostroke is used to turn off the outline that p5 draws by default around every triangle of a model
     // fill(200);
     model(room);
-    model(rug);
+    model(rug1);
+    model(rug2);
+    model(rug3);
 }
 
 function windowResized() {
