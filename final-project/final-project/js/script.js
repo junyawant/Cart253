@@ -74,8 +74,16 @@ function draw() {
     // fill(200);
     model(room);
     model(rug1);
+
+    push();
+    texture(rugTexture);
     model(rug2);
+    pop();
+
+    push();
+    texture(rugTexture);
     model(rug3);
+    pop();
 }
 
 function windowResized() {
