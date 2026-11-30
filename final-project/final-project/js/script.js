@@ -21,15 +21,14 @@ let room; //blend file with just the walls, furniture, roof, floor
 let roomdetails; //blend file with decorations
 
 //FOR DECORATION
-let poster1;
+let postersframe;
+
 let posterface1;
 let poster1Texture;
 
-let poster2;
 let posterface2;
 let poster2Texture;
 
-let poster3;
 let posterface3;
 let poster3Texture;
 
@@ -62,15 +61,13 @@ async function setup() {
     rugTexture = await loadImage("assets/Round_Rugs.png");
 
     //POSTERS
-    poster1 = await loadModel("assets/poster1.obj", ".obj");
+    postersframe = await loadModel("assets/postersframe.obj", ".obj");
     posterface1 = await loadModel("assets/poster1face.obj", ".obj");
     poster1Texture = await loadImage("assets/bleachposter.jpg");
 
-    poster2 = await loadModel("assets/poster2.obj", ".obj");
     posterface2 = await loadModel("assets/poster2face.obj", ".obj");
     poster2Texture = await loadImage("assets/avatarposter.jpg");
 
-    poster3 = await loadModel("assets/poster3.obj", ".obj");
     posterface3 = await loadModel("assets/poster3face.obj", ".obj");
     poster3Texture = await loadImage("assets/narutoposter.jpg");
 
@@ -100,9 +97,7 @@ function draw() {
     if (!roomdetails) return;
     if (!carbed) return;
     if (!skateboards) return;
-    if (!poster1) return;
-    if (!poster2) return;
-    if (!poster3) return;
+    if (!postersframe) return;
 
     orbitControl(); //allows me to drag, scroll, and pan around the 3D space
     ambientLight(60);
@@ -121,8 +116,8 @@ function draw() {
 
     //UNINTERACTABLE 
     //ROOM
-    // model(room);
-    // model(roomdetails);
+    model(room);
+    model(roomdetails);
 
     //FLOOR RUGS
     model(rug1);
@@ -138,23 +133,21 @@ function draw() {
     pop();
 
     //POSTERS
-    model(poster1);
-    model(poster2);
-    model(poster3);
+    model(postersframe);
 
     push();
-    model(posterface1);
     texture(poster1Texture)
+    model(posterface1);
     pop();
 
     push();
-    model(posterface2);
     texture(poster2Texture)
+    model(posterface2);
     pop();
 
     push();
-    model(posterface3);
     texture(poster3Texture)
+    model(posterface3);
     pop();
     
     //INTERACTABLE
