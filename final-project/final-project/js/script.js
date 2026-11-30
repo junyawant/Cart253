@@ -22,12 +22,15 @@ let roomdetails; //blend file with decorations
 
 //FOR DECORATION
 let poster1;
+let posterface1;
 let poster1Texture;
 
 let poster2;
+let posterface2;
 let poster2Texture;
 
 let poster3;
+let posterface3;
 let poster3Texture;
 
 
@@ -58,13 +61,17 @@ async function setup() {
     rug3 = await loadModel("assets/rug3.obj", ".obj");
     rugTexture = await loadImage("assets/Round_Rugs.png");
 
+    //POSTERS
     poster1 = await loadModel("assets/poster1.obj", ".obj");
+    posterface1 = await loadModel("assets/poster1face.obj", ".obj");
     poster1Texture = await loadImage("assets/bleachposter.jpg");
 
     poster2 = await loadModel("assets/poster2.obj", ".obj");
+    posterface2 = await loadModel("assets/poster2face.obj", ".obj");
     poster2Texture = await loadImage("assets/avatarposter.jpg");
 
     poster3 = await loadModel("assets/poster3.obj", ".obj");
+    posterface3 = await loadModel("assets/poster3face.obj", ".obj");
     poster3Texture = await loadImage("assets/narutoposter.jpg");
 
     //INTERACTABLE MODELS
@@ -114,8 +121,8 @@ function draw() {
 
     //UNINTERACTABLE 
     //ROOM
-    model(room);
-    model(roomdetails);
+    // model(room);
+    // model(roomdetails);
 
     //FLOOR RUGS
     model(rug1);
@@ -131,22 +138,25 @@ function draw() {
     pop();
 
     //POSTERS
-    push();
-    texture(poster1Texture);
     model(poster1);
-    pop();
-
-    push();
-    texture(poster2Texture);
     model(poster2);
+    model(poster3);
+
+    push();
+    model(posterface1);
+    texture(poster1Texture)
     pop();
 
     push();
-    texture(poster3Texture);
-    model(poster3);
+    model(posterface2);
+    texture(poster2Texture)
     pop();
 
-
+    push();
+    model(posterface3);
+    texture(poster3Texture)
+    pop();
+    
     //INTERACTABLE
     model(carbed);
     model(skateboards);
