@@ -33,6 +33,11 @@ let poster2Texture;
 let posterface3;
 let poster3Texture;
 
+let amp;
+let ampTexture;
+let guitaradds;
+let guitaraddsTexture
+
 
 //Importing Models with textures
 //RUGS
@@ -45,6 +50,15 @@ let rugTexture; //only used if the texture doesnt show
 let carbed;
 let skateboards;
 let guitars;
+let basketball;
+let couch;
+let guitarbass;
+let guitarbassTexture;
+let water1;
+let water1Texture;
+let water2;
+let water2Texture;
+let tv;
 
 async function setup() {
     createCanvas(windowWidth, windowHeight, WEBGL);
@@ -55,9 +69,12 @@ async function setup() {
     //IMPORTANT: (file path, file type) tells p5 what format to read to keep size + position of model
 
     //UNINTERACTABLE MODELS
+    //GENERAL ROOM
     room = await loadModel("assets/noninteractable.obj", ".obj");
     roomdetails = await loadModel("assets/roomdetailsnoninteract.obj", ".obj");
     roommoredetails = await loadModel("assets/roommoredetails.obj", ".obj");
+
+    // RUGS
     rug1 = await loadModel("assets/rug1.obj", ".obj");
     rug2 = await loadModel("assets/rug2.obj", ".obj");
     rug3 = await loadModel("assets/rug3.obj", ".obj");
@@ -78,6 +95,19 @@ async function setup() {
     carbed = await loadModel("assets/carbed.obj", ".obj");
     skateboards = await loadModel("assets/skateboards.obj", ".obj");
     guitars = await loadModel("assets/guitars.obj", ".obj");
+    basketball = await loadModel("assets/guitars.obj", ".obj");
+    couch = await loadModel("assets/couch.obj", ".obj");
+    guitarbass = await loadModel("assets/guitarbass.obj", ".obj");
+    guitarbassTexture = await loadImage("assets/BassLP_Material_BaseColor.png");
+    guitaradds = await loadModel("assets/guitaradds.obj", ".obj");
+    guitaraddsTexture = await loadImage("assets/SceneLP_Scene_BaseColor.png");
+    amp = await loadModel("assets/amp.obj", ".obj");
+    ampTexture = await loadImage("assets/Comb_Comb_BaseColor.png");
+    water1 = await loadModel("assets/water1.obj", ".obj");
+    water1Texture = await loadImage("assets/Water_Cooler_BaseColor.png");
+    water2 = await loadModel("assets/water2.obj", ".obj");
+    water2Texture = await loadImage("assets/Big_Bottle_BaseColor.png");
+    tv = await loadModel("assets/tv.obj", ".obj");
 
 
 
@@ -159,6 +189,34 @@ function draw() {
     model(carbed);
     model(skateboards);
     model(guitars);
+    model(tv);
+    model(basketball);
+    model(couch);
+
+    push();
+    texture(guitarbassTexture)
+    model(guitarbass);
+    pop();
+
+    push();
+    texture(guitaraddsTexture)
+    model(guitaradds);
+    pop();
+
+    push();
+    texture(ampTexture)
+    model(amp);
+    pop();
+
+    push();
+    texture(water1Texture)
+    model(water1);
+    pop();
+
+    push();
+    texture(water2Texture)
+    model(water2);
+    pop();
 
 }
 
