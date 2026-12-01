@@ -1,0 +1,49 @@
+# Blender 5.2.3 LTS MTL File: 'individualroom.blend'
+# www.blender.org
+
+newmtl Bass.002
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd usedmodels/before-concert/textures/BassLP_Material_BaseColor.png
+map_Pm C:/Users/Andrew/Desktop/Bass/Texture/BassLP_Material_Metallic.png
+map_Pr C:/Users/Andrew/Desktop/Bass/Texture/BassLP_Material_Roughness.png
+map_Bump -bm 1.000000 C:/Users/Andrew/Desktop/Bass/Texture/BassLP_Material_Normal.png
+
+newmtl Comb.002
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd usedmodels/before-concert/textures/Comb_Comb_BaseColor.png
+map_Pm before-concert/textures/Comb_Comb_Metallic.png
+map_Pr C:/Users/Andrew/Desktop/Bass/Comb/Texture/Comb_Comb_Roughness.png
+map_Bump -bm 1.000000 C:/Users/Andrew/Desktop/Bass/Comb/Texture/Comb_Comb_Normal.png
+
+newmtl Material.220
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Pr 0.500000
+Pm 0.010000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd usedmodels/before-concert/textures/SceneLP_Scene_BaseColor.png

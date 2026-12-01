@@ -1,0 +1,17 @@
+# Blender 5.2.3 LTS MTL File: 'individualroom.blend'
+# www.blender.org
+
+newmtl Big_Bottle
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 3
+Pr 0.690035
+Pm 0.010000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd usedmodels/office-props-pack/textures/Big_Bottle_BaseColor.png
