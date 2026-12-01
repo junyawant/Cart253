@@ -175,6 +175,25 @@ function findBox(o) {
     }
 }
 
+//Creates the text panel/box
+//This part was a little confusing for me to figure out, until I realized I am working in a 3D space, so text() would not work since you are moving around in this space
+//Feels like im coding in 211 (LOL)
+function buildTextPanel() {
+    panel = createDiv(""); //found in reference (DOM functions), also used in 211 HTML classes
+    panel.position(24, windowHeight - 220);
+    panel.style("width", "380px");
+    panel.style("padding", "16px 20px");
+    panel.style("background", "rgba(20, 20, 25, 0.9)");
+    panel.style("color", "white");
+    panel.style("font-family", "Arial, sans-serif");
+    panel.style("border-radius", "10px");
+
+    bodyText = createP("") //p5 reference
+    bodyText.parent(panel); //puts the paragraph inside of the box
+
+    panel.hide(); //panel stays hidden until the user clicks on an object
+}
+
 /**
  * OOPS I DIDN'T DESCRIBE WHAT MY DRAW DOES!
 */
