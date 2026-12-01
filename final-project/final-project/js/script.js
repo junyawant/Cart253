@@ -61,7 +61,7 @@ let clicked = false; //becomes true when the user clicks on one of the models
 let pressX = 0; 
 let pressY= 0;
 let panel; //the box that holds the text
-let text; //paragraph/text inside the box
+let bodyText; //paragraph/text inside the box
 
 async function setup() {
     createCanvas(windowWidth, windowHeight, WEBGL);
@@ -120,7 +120,7 @@ async function setup() {
     // It sets how close and how far things can be before the camera stops drawing them
     //In blender, there is a similar setting such as "Depth" which limits how much of a model you can see within your scene before it is "covered in grey" -> easier to visualize and shown in journal
     perspective(PI / 3, width / height, 1, 10000);
-
+    buildInteractables();
     loaded = true; //means all models are ready and draW() can start drawing the models
 
 }
@@ -137,19 +137,19 @@ function buildInteractables() {
     { model: guitars, tex: null,
         text: "PLACEHOLDER"}, 
 
-    { model: guitarbass, tex: null,
+    { model: guitarbass, tex: guitarbassTexture,
         text: "PLACEHOLDER"}, 
 
     { model: couch, tex: null,
         text: "PLACEHOLDER"}, 
 
-    { model: amp, tex: null,
+    { model: amp, tex: ampTexture,
         text: "PLACEHOLDER"}, 
 
     { model: tv, tex: null,
         text: "PLACEHOLDER"}, 
 
-    { model: water1, tex: null,
+    { model: water1, tex: water1Texture,
         text: "PLACEHOLDER"}, 
 
     { model: basketball, tex: null,
@@ -157,6 +157,23 @@ function buildInteractables() {
     ];
 }
 
+//finds smallest box around a model (while checking its points, so that the sketch knows how big the object is and where it sits in my scene)
+function findBox(o) {
+    //reminder = o refers to "object", v = vertex/vertices
+    //1x = smallest, 2x = biggest
+    //Infinity = bigger than any real number
+    // User later to draw an outline around the models and checks if they are clicked
+
+    o.x1 = Infinity; o.x2 = Infinity; //smallest + biggest x
+    o.y1 = Infinity; o.y2 = Infinity; //smallest + biggest y
+    o.z1 = Infinity; o.z2 = Infinity; //smallest + biggest z
+
+    for (const v of o.model.vertices) {
+        o.x1 = min(o.x1, v.x); o.x2 = max(o.x2, v.x);
+        o.y1 = min(o.y1, v.y); o.y2 = max(o.y2, v.y);
+        o.z1 = min(o.z1, v.z); o.z2 = max(o.z2, v.z);
+    }
+}
 
 /**
  * OOPS I DIDN'T DESCRIBE WHAT MY DRAW DOES!
