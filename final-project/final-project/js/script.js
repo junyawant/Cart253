@@ -38,6 +38,8 @@ let ampTexture;
 let guitaradds;
 let guitaraddsTexture
 
+let blindsandtable;
+
 
 //Importing Models with textures
 //RUGS
@@ -74,6 +76,8 @@ async function setup() {
     roomdetails = await loadModel("assets/roomdetailsnoninteract.obj", ".obj");
     roommoredetails = await loadModel("assets/roommoredetails.obj", ".obj");
 
+    // DECORATION
+    blindsandtable  = await loadModel("assets/blindsandtable.obj", ".obj");
     // RUGS
     rug1 = await loadModel("assets/rug1.obj", ".obj");
     rug2 = await loadModel("assets/rug2.obj", ".obj");
@@ -166,6 +170,9 @@ function draw() {
     texture(rugTexture);
     model(rug3);
     pop();
+
+    //DECORATION
+    model(blindsandtable);
 
     //POSTERS
     model(postersframe);
