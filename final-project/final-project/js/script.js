@@ -194,6 +194,13 @@ function draw() {
     scale(100);
     rotateX(PI); //blender's orientation of up is p5's orientation of down, this makes it so that my room is now loaded in the wrong way (normal view of a room and not an upside down one)
     noStroke();  // In this 3D view, nostroke is used to turn off the outline that p5 draws by default around every triangle of a model
+
+    //if the user clicked the mouse, find out which object it was clicking on
+    if (clicked) {
+        clicked = false;
+        selectedIndex = findClickedObject();
+        updatePanel();
+    }
     
     //LOADING MODELS
 
@@ -325,6 +332,19 @@ function findClickedObject(){
     }
     return best; //-1 means nothing was clicked
 }
+
+function mousePressed() {
+    pressX = mouseX;
+    pressY = mouseY;
+}
+
+function mouseReleased() {
+    //only count it as a click if the mouse barely moved (otherwise it means the user was dragging around the mouse to look around the scene)
+    if (dist (mouseX, mouseY, pressX, pressY) < 5) {
+        clicked = true;
+    }
+}
+
 function windowResized() {
     resizeCanvas(windowWidth, windowHeight);
     perspective(PI / 3, width / height, 1, 10000); //keeps the view from stretching after a resize
