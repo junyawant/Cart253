@@ -124,6 +124,38 @@ async function setup() {
     loaded = true; //means all models are ready and draW() can start drawing the models
 
 }
+//Building a list of everything a user can click.
+function buildInteractables() {
+    interactables = [
+    // tex: null = texture image for model, null = none. model gets its colors from the blender file, but other WITH textures, is applied inside of draw()
+    { model: carbed, tex: null,
+        text: "I used to love my car bed. It was blue, but a lot less cooler than this one. I remember my parents telling me I cried when I had to get rid of it when we moved."}, 
+
+    { model: skateboards, tex: null,
+        text: "PLACEHOLDER"}, 
+
+    { model: guitars, tex: null,
+        text: "PLACEHOLDER"}, 
+
+    { model: guitarbass, tex: null,
+        text: "PLACEHOLDER"}, 
+
+    { model: couch, tex: null,
+        text: "PLACEHOLDER"}, 
+
+    { model: amp, tex: null,
+        text: "PLACEHOLDER"}, 
+
+    { model: tv, tex: null,
+        text: "PLACEHOLDER"}, 
+
+    { model: water1, tex: null,
+        text: "PLACEHOLDER"}, 
+
+    { model: basketball, tex: null,
+        text: "PLACEHOLDER"}
+    ];
+}
 
 
 /**
