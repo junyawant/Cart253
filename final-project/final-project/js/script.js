@@ -58,8 +58,8 @@ let loaded = false;
 let interactables = [];
 let selectedIndex = -1 //which object is selected
 let clicked = false; //becomes true when the user clicks on one of the models
-let pressX = 0; 
-let pressY= 0;
+let pressX = 0;
+let pressY = 0;
 let panel; //the box that holds the text
 let bodyText; //paragraph/text inside the box
 
@@ -78,7 +78,7 @@ async function setup() {
     roommoredetails = await loadModel("assets/roommoredetails.obj", ".obj");
 
     // DECORATION
-    blindsandtable  = await loadModel("assets/blindsandtable.obj", ".obj");
+    blindsandtable = await loadModel("assets/blindsandtable.obj", ".obj");
     // RUGS
     rug1 = await loadModel("assets/rug1.obj", ".obj");
     rug2 = await loadModel("assets/rug2.obj", ".obj");
@@ -128,33 +128,51 @@ async function setup() {
 //Building a list of everything a user can click.
 function buildInteractables() {
     interactables = [
-    // tex: null = texture image for model, null = none. model gets its colors from the blender file, but other WITH textures, is applied inside of draw()
-    { model: carbed, tex: null,
-        text: "I used to love my car bed. It was blue, but a lot less cooler than this one. I remember my parents telling me I cried when I had to get rid of it when we moved."}, 
+        // tex: null = texture image for model, null = none. model gets its colors from the blender file, but other WITH textures, is applied inside of draw()
+        {
+            model: carbed, tex: null,
+            text: "I used to love my car bed. It was blue, but a lot less cooler than this one. I remember my parents telling me I cried when I had to get rid of it when we moved."
+        },
 
-    { model: skateboards, tex: null,
-        text: "PLACEHOLDER"}, 
+        {
+            model: skateboards, tex: null,
+            text: "PLACEHOLDER"
+        },
 
-    { model: guitars, tex: null,
-        text: "PLACEHOLDER"}, 
+        {
+            model: guitars, tex: null,
+            text: "PLACEHOLDER"
+        },
 
-    { model: guitarbass, tex: guitarbassTexture,
-        text: "PLACEHOLDER"}, 
+        {
+            model: guitarbass, tex: guitarbassTexture,
+            text: "PLACEHOLDER"
+        },
 
-    { model: couch, tex: null,
-        text: "PLACEHOLDER"}, 
+        {
+            model: couch, tex: null,
+            text: "PLACEHOLDER"
+        },
 
-    { model: amp, tex: ampTexture,
-        text: "PLACEHOLDER"}, 
+        {
+            model: amp, tex: ampTexture,
+            text: "PLACEHOLDER"
+        },
 
-    { model: tv, tex: null,
-        text: "PLACEHOLDER"}, 
+        {
+            model: tv, tex: null,
+            text: "PLACEHOLDER"
+        },
 
-    { model: water1, tex: water1Texture,
-        text: "PLACEHOLDER"}, 
+        {
+            model: water1, tex: water1Texture,
+            text: "PLACEHOLDER"
+        },
 
-    { model: basketball, tex: null,
-        text: "PLACEHOLDER"}
+        {
+            model: basketball, tex: null,
+            text: "PLACEHOLDER"
+        }
     ];
     for (const o of interactables) {
         findBox(o);
@@ -233,7 +251,7 @@ function draw() {
         selectedIndex = findClickedObject();
         updatePanel();
     }
-    
+
     //LOADING MODELS
 
     //UNINTERACTABLE 
@@ -275,7 +293,7 @@ function draw() {
     texture(poster3Texture);
     model(posterface3);
     pop();
-    
+
     //INTERACTABLE
     model(carbed);
     model(skateboards);
@@ -322,14 +340,14 @@ function drawOutline(o) {
     translate((o.x1 + o.x2) / 2, (o.y1 + o.y2) / 2, (o.z1 + o.z2) / 2); //move to the middle of the object
     noFill();
     stroke(255, 210, 60);
-    strokeWeight(3);    
+    strokeWeight(3);
     box(o.x2 - o.x1 + padding, o.y2 - o.y1 + padding, o.z2 - o.z1 + padding);
     pop();
 }
 
 //This function checks: which object is under the mouse rn? 
 // Basically makes the object's "3D box" into a flat rectangle, then checks if the mouse is inside said rectangle
-function findClickedObject(){
+function findClickedObject() {
     //position in the interactbles list of the best match of what model clicked
     let best = -1;
     //the size of the best match's rectangle/outline (starts at infinity so that any real rectangle is smaller + replaces it)
@@ -343,26 +361,26 @@ function findClickedObject(){
         let bottom = -Infinity
 
         for (const x of [o.x1, o.x2]) {
-            for (const y of [o.y1, o.y2]) { 
+            for (const y of [o.y1, o.y2]) {
                 for (const z of [o.z1, o.z2]) {
                     //worldtoscreen (reference page) = converts 3D world coordinates to 2D
                     //bascially, turning a corner into a 2D screen position
                     const p = worldToScreen(x, y, z); //where this corner appears on screen
 
                     left = min(left, p.x);
-                    right = max (right, p.x);
-                    top = min (top, p.y);
+                    right = max(right, p.x);
+                    top = min(top, p.y);
                     bottom = max(bottom, p.y);
+                }
+            }
         }
-    }
-}
 
-    //checks: is the mouse inside this object's area on the screen?
-    if (mouseX > left && mouseX < right && mouseY > top && mouseY < bottom) {
-        const area = (right - left) * (bottom - top);
-        if (area < bestArea) {
-            bestArea = area;
-            best = 1;
+        //checks: is the mouse inside this object's area on the screen?
+        if (mouseX > left && mouseX < right && mouseY > top && mouseY < bottom) {
+            const area = (right - left) * (bottom - top);
+            if (area < bestArea) {
+                bestArea = area;
+                best = i;
             }
         }
     }
@@ -376,13 +394,13 @@ function mousePressed() {
 
 function mouseReleased() {
     //only count it as a click if the mouse barely moved (otherwise it means the user was dragging around the mouse to look around the scene)
-    if (dist (mouseX, mouseY, pressX, pressY) < 5) {
+    if (dist(mouseX, mouseY, pressX, pressY) < 5) {
         clicked = true;
     }
 }
 
 function keyPressed() {
-    if (keyCode === ESCAPE) {
+    if (key === ESCAPE) {
         selectedIndex = -1;
         updatePanel();
     }
