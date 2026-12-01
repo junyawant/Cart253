@@ -194,6 +194,15 @@ function buildTextPanel() {
     panel.hide(); //panel stays hidden until the user clicks on an object
 }
 
+function updatePanel() {
+    if (selectedIndex < 0) {
+        panel.hide();
+    } else {
+        bodyText.html(interactables, [selectedIndex].text) //yet another p5 reference with the save
+        panel.show();
+    }
+}
+
 /**
  * OOPS I DIDN'T DESCRIBE WHAT MY DRAW DOES!
 */
