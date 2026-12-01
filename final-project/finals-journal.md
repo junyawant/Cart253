@@ -12,6 +12,14 @@
 4. Card Deck (Combine with final for 214?)
 5. Sports
 
+## INSPIRATION
+
+Heavily inspired by games such as: Life is Strange, Marie's Rom
+
+![Screenshot from Google](journalimages/maxroom.jpg)
+![Screenshot from Google](journalimages/chloeroom.webp)
+![Screenshot from Google](journalimages/marieroom.jpg)
+
 ## DOCUMENTATION/PROCESS
 
 ### WEEK 1 PROGRESS
@@ -23,6 +31,7 @@
 Last week, I spent my class time making this rough draft of a blender scene, which is meant to mimic my very own room at home. 
 
 While I have had many ideas for this project (like the use of planet, and buildings sticking out like in the image below), I ultimately changed my mind. 
+
 ![Reference Image](journalimages/planet.png)
 
 I find that working with the planet's overall shape would limit me a lot artistically and even possibly complicate things for me. Nonetheless, my vision for my final prototype is to create an interactive room, using webGL. While I've made a number of projects usings webGL in college for assignments, I am definitely challenging myself to see just what potential I have in creating things I find meaningful/beautiful which fit my artistic views (I mean this in a way that I often feel as if I dont translate my ideas for projects in a way that succesfully feels portfolio kind of material). 
@@ -32,34 +41,40 @@ I feel as though this project will be a fun yet difficult process for me, as it 
 #### Testing Out in P5.js
 
 ![Screenshot from Blender](journalimages/p5firstload.png)
+
 This screenshot demonstrates the aftermath of my first time loading in my blender scene using p5.js. Throughout my code, as well as my commits, it is clear that the process was definitely not an easy one. 
 
 ![Screenshot from Blender](journalimages/depth-example.png)
+
 One issue that I kept coming across was this "camera clipping" sort of affect, where if I looked around the scene, certain parts of my model would no longer be drawn. It is still an issue I am trying to solve, but it reminded me of an effect that is also present when modeling in blender, using big spaces. It is called "depth", where after a certain amount of distance, parts of your model will be covered by this "gray" background.
 
 ![Screenshot from Blender](journalimages/p5loadfail.png)
+
 In this screenshot, I tried fixing my scene as it was really dark, but failed to do so. Some of my issues lied in: lighting, modelling certain assets wrong(forgetting to recalculate normals), size and colors.
 
 ![Screenshot from Blender](journalimages/p5load1.png)
+
 This screenshot is the aftermath of playing around with some of my code as well as reuploading my model a couple of times after fixing some issues.
-
-
 
 #### Process in Blender
 
 For the last few weeks, what I hadnt anticipated was how long it would take me to model the room I was gonna work in. 
 
 ![Screenshot from Blender](journalimages/room%20variations1.png)
+
 This screenshot shows what my initial room looked like
 
 ![Screenshot from Blender](journalimages/roomvariations2.png)
+
 I started testing out with a different look for my room, the first one felt too plain.
 
 The images below showcase how my blender file appears as a whole (seperate models to the right, room variations on the left) along with a top view of the different variations.
+
 ![Screenshot from Blender](journalimages/topviewvariations.png)
 ![Screenshot from Blender](journalimages/sceneview.png)
 
 The pictures below display the initial appearance of my room, which didnt not feel personal enough. (all models made personally here)
+
 ![Screenshot from Blender](journalimages/initialv1.png)
 ![Screenshot from Blender](journalimages/initialv2.png)
 ![Screenshot from Blender](journalimages/initialv3.png)
@@ -72,24 +87,56 @@ The images below are the most recent changes made, from a top/above view of the 
 
 This screenshot is from different blender files where I am using models and assets that can be found [here](https://sketchfab.com/feed)
 The reason I decided to switch from my own personal models to equally combining it with free, downloadable models online is because I wanted to save as much time as possible working on my code rather than obsessing over the actual scene itself.
+
 ![Screenshot from Blender](journalimages/loadingassets.png)
 ![Screenshot from Blender](journalimages/loadingassets1.png)
+
+## Finished Blender Scene
+
+A collection of the "finished" view of the room in blender
 
 ![Screenshot from Blender](journalimages/almost1.png)
 ![Screenshot from Blender](journalimages/almost2.png)
 ![Screenshot from Blender](journalimages/almost3.png)
+
+In p5, colors appear a lot more different than they do in blender. I had to saturate and lower some of color values to match what I saw when loading in the project through the live server web of p5.
+
+![Screenshot from Blender](journalimages/sat1.png)
+![Screenshot from Blender](journalimages/sat2.png)
+
+## Uploading to P5 Process
+
+From here, my long, tiring process of uploading each model (either interactable, or non interactable, or in groups) into my project files. 
+
+The screenshots below show the first few frames/structures of the blender space what will not be interacted with.
+From here, I had FINALLY fixed that issue of "camera clipping", turns out it all lied in the way I was loading in my model in the first place, an element of code with "true" at the end (mind blurry, would have to check past commit messages/versions) was creating this weird effect. The room now is scaled and loaded in properly without that gray "depth".
+
 ![Screenshot from Blender](journalimages/load1.png)
 ![Screenshot from Blender](journalimages/load2.png)
 ![Screenshot from Blender](journalimages/load3.png)
 ![Screenshot from Blender](journalimages/load4.png)
-![Screenshot from Blender](journalimages/nearfinished.png)
+
+An issue I'm still combatting: Image Displays
+In blender, I had many of my screen or objects paired with an image texture like the tv, computer, gaming laptop, picture frames, which for some reason did not import properly in my scene.
+
+This first screenshot shows me trying to debug the issue by commenting out the floors, walls, and ceiling of the scene, along with other things that may potentially be conflicting with the images or the model.
+
 ![Screenshot from Blender](journalimages/poster.png)
+
+After a long while of confusion, I moved around the scene and realized, my images WERE being loaded and drawn, just not at the right place. I tried exporting the poster as individual faces through blender with the image texture, but to no avail. So I have left most things blank if they require a good amount of texture that would need each piece of the model to be imported individually. My hope is to continue to work on my scene but to go back, either recreate the models with just color to simplify my life or to just simply remove them.
+
 ![Screenshot from Blender](journalimages/posterissue.png)
+
+The screenshots below showcase my progress of slowly imported my models into the 3D space.
 ![Screenshot from Blender](journalimages/prog1.png)
 ![Screenshot from Blender](journalimages/prog2.png)
 ![Screenshot from Blender](journalimages/prog3.png)
-![Screenshot from Blender](journalimages/sat1.png)
-![Screenshot from Blender](journalimages/sat2.png)
+
+## The Appearance of my Project (Unfinished)
+
+![Screenshot from Blender](journalimages/nearfinished.png)
+
+Where the project stands as of December 1st, 2026.
 
 
 
