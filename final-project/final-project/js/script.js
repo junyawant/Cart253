@@ -136,42 +136,42 @@ function buildInteractables() {
 
         {
             model: skateboards, tex: null,
-            text: "PLACEHOLDER"
+            text: "Skateboarding has been something that I've loved for years. When I was 12, I went out on a ride and thought I could ride out this hill. Yeah.. didn't work out and now I have a scar on my right knee from it."
         },
 
         {
             model: guitars, tex: null,
-            text: "PLACEHOLDER"
+            text: "Music has always been the biggest thing in my life, I started learning the piano at 4 years old, but always thought the guitar was cooler, which I started learning at the age of 15."
         },
 
         {
             model: guitarbass, tex: guitarbassTexture,
-            text: "PLACEHOLDER"
+            text: "I've always wanted to learn the bass. There was this joke in my family that if I REALLY wanted an electric guitar maybe it'd become the bassist for our family gatherings. (still has yet to happen)"
         },
 
         {
             model: couch, tex: null,
-            text: "PLACEHOLDER"
+            text: "This couch was almost ALWAYS a couch bed. You'd take the covers off and BAM. A place for guests to sleep."
         },
 
         {
             model: amp, tex: ampTexture,
-            text: "PLACEHOLDER"
+            text: "I actually have a much smaller amp than these ones, but I wish it was bigger. My neighbors would probably hate me though, (nurses working night shifts) so now I have to wear headphones when I pull out my electric guitar."
         },
 
         {
             model: tv, tex: null,
-            text: "PLACEHOLDER"
+            text: "Ah yes, the ol' tv. Played a bunch of PS4 back when I was in highschool. I use it to play console, watch or play on my swtich. Fun fact, when I was first introduced to Zelda, I was given the game Skyward Sword to play. Never knew there was a setting to set your controls to play it normally until I watched a walkthrough video after almost beating the game. "
         },
 
         {
             model: water1, tex: water1Texture,
-            text: "PLACEHOLDER"
+            text: "The story behind this water dispensor is actually quite ironic. I had a habit of forgetting to drink water back when I was younger, so my dad got it thinking it would somewhat motivate me to drink more since I didnt have to go in the fridge to get the water pitcher. Yeah.. so now it stays in the kitchen since I was emptying the water tank too often on my own."
         },
 
         {
             model: basketball, tex: null,
-            text: "PLACEHOLDER"
+            text: "In highschool, I was playing for my highschool team until I lost my love for playing the sport. A coach doing a little way too much and teammates with a lack of communication sucks. Still enjoy it though, was a big of Kyrie when I was younger."
         }
     ];
     for (const o of interactables) {
