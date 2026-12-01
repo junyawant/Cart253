@@ -1,23 +1,31 @@
-# TITLE OF PROJECT
+---
+---
 
-AUTHOR NAME
+# What's Her Story?
 
-[View this project online](URL_FOR_THE_RUNNING_PROJECT)
+## A final project by Erica Galvez
+
+- [View this project online](https://junyawant.github.io/Cart253//final-project/final-project/)
+- [View the code for this project here](https://github.com/junyawant/Cart253/blob/main/final-project/final-project/js/script.js)
+
+![whatsherstory](./assets/images/whatsherstory.png)
+
 
 ## Description
 
-This description should help the reader understand what the program is, anything they should know to be able to experience it (controls, special features, etc.), and what the desired user experience is. For example:
+This is my final project: What's Her Story?
+
+WHS is an interactive experience that takes place in a 3D space using WEBGL. The setting takes place in the artist's room with objects around that tell you stories about what makes her the person she is today. 
+
+## How it Works
+- Use your mouse to click on the different models in the scene
+
+Use the Mouse for navigation 
+- LMB to move around the scene
+- RMB to turn around in the scene
+- ESC to hide the panel text
 
 ## Attribution
 
-This bit should attribute any code, assets or other elements used taken from other sources. For example:
-
 > - This project uses [p5.js](https://p5js.org).
-> - The clown image is a capture of the clown from the Apple emoji character set.
-> - The barking sound effect is "single dog bark 1" by crazymonke9 from freesound.org: https://freesound.org/people/crazymonke9/sounds/418107/
-
-## License
-
-This bit could include the license you want to apply to your work. For example:
-
-> This project is licensed under a Creative Commons Attribution ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.en)) license with the exception of libraries and other components with their own licenses.
+> - This project uses free downloadable models from [Sketchfab](https://sketchfab.com/feed)
