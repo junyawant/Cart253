@@ -79,6 +79,7 @@ async function setup() {
 
     // DECORATION
     blindsandtable = await loadModel("assets/blindsandtable.obj", ".obj");
+
     // RUGS
     rug1 = await loadModel("assets/rug1.obj", ".obj");
     rug2 = await loadModel("assets/rug2.obj", ".obj");
@@ -136,7 +137,7 @@ function buildInteractables() {
 
         {
             model: skateboards, tex: null,
-            text: "Skateboarding has been something that I've loved for years. When I was 12, I went out on a ride and thought I could ride out this hill. Yeah.. didn't work out and now I have a scar on my right knee from it."
+            text: "Skateboarding has been something that I've loved for years. When I was 12, I went out on a ride and thought I could ride out the hill. Yeah.. didn't work out and now I have a scar on my right knee from it."
         },
 
         {
@@ -161,17 +162,17 @@ function buildInteractables() {
 
         {
             model: tv, tex: null,
-            text: "Ah yes, the ol' tv. Played a bunch of PS4 back when I was in highschool. I use it to play console, watch or play on my swtich. Fun fact, when I was first introduced to Zelda, I was given the game Skyward Sword to play. Never knew there was a setting to set your controls to play it normally until I watched a walkthrough video after almost beating the game. "
+            text: "Ah yes, the good ol' tv. Played a bunch of PS4 back when I was in highschool. I use it to play console, watch or play on my switch. Fun fact, when I was first introduced to Zelda, I was given the game Skyward Sword to play. Never knew there was a setting to set your controls to play it normally until I watched a walkthrough video after almost beating the game. "
         },
 
         {
             model: water1, tex: water1Texture,
-            text: "The story behind this water dispensor is actually quite ironic. I had a habit of forgetting to drink water back when I was younger, so my dad got it thinking it would somewhat motivate me to drink more since I didnt have to go in the fridge to get the water pitcher. Yeah.. so now it stays in the kitchen since I was emptying the water tank too often on my own."
+            text: "The story behind this water dispenser is actually quite ironic. I had a habit of forgetting to drink water back when I was younger, so my dad got it thinking it would somewhat motivate me to drink more since I didnt have to go in the fridge to get the water pitcher. Yeah.. so now it stays in the kitchen since I was emptying the water tank too often on my own."
         },
 
         {
             model: basketball, tex: null,
-            text: "In highschool, I was playing for my highschool team until I lost my love for playing the sport. A coach doing a little way too much and teammates with a lack of communication sucks. Still enjoy it though, was a big of Kyrie when I was younger."
+            text: "In highschool, I was playing for my highschool team until I lost my love for playing the sport. A coach doing a little way too much and teammates with a lack of communication sucks. Still enjoy it though, was a big fan of Kyrie when I was younger."
         }
     ];
     for (const o of interactables) {
