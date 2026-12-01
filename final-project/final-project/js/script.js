@@ -54,6 +54,15 @@ let tv;
 //Becomes true once every model + image finishes loading
 let loaded = false;
 
+//INTERACTIVE FUNCTIONALITIES
+let interactables = [];
+let selectedIndex = -1 //which object is selected
+let clicked = false; //becomes true when the user clicks on one of the models
+let pressX = 0; 
+let pressY= 0;
+let panel; //the box that holds the text
+let text; //paragraph/text inside the box
+
 async function setup() {
     createCanvas(windowWidth, windowHeight, WEBGL);
 
