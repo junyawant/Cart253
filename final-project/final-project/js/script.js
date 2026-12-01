@@ -24,29 +24,21 @@ let roommoredetails;
 //FOR DECORATION
 let postersframe;
 
-let posterface1;
-let poster1Texture;
+let posterface1, poster1Texture;
 
-let posterface2;
-let poster2Texture;
+let posterface2, poster2Texture;
 
-let posterface3;
-let poster3Texture;
+let posterface3, poster3Texture;
 
-let amp;
-let ampTexture;
-let guitaradds;
-let guitaraddsTexture
+let amp, ampTexture;
+let guitaradds, guitaraddsTexture
 
 let blindsandtable;
 
 
 //Importing Models with textures
 //RUGS
-let rug1;
-let rug2;
-let rug3;
-let rugTexture; //only used if the texture doesnt show
+let rug1, rug2, rug3, rugTexture; //only used if the texture doesnt show
 
 //INTERACTABLE MODELS
 let carbed;
@@ -54,12 +46,9 @@ let skateboards;
 let guitars;
 let basketball;
 let couch;
-let guitarbass;
-let guitarbassTexture;
-let water1;
-let water1Texture;
-let water2;
-let water2Texture;
+let guitarbass, guitarbassTexture;
+let water1, water1Texture;
+let water2, water2Texture;
 let tv;
 
 //Becomes true once every model + image finishes loading
