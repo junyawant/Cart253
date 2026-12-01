@@ -62,6 +62,9 @@ let water2;
 let water2Texture;
 let tv;
 
+//Becomes true once every model + image finishes loading
+let loaded = false;
+
 async function setup() {
     createCanvas(windowWidth, windowHeight, WEBGL);
 
@@ -99,7 +102,7 @@ async function setup() {
     carbed = await loadModel("assets/carbed.obj", ".obj");
     skateboards = await loadModel("assets/skateboards.obj", ".obj");
     guitars = await loadModel("assets/guitars.obj", ".obj");
-    basketball = await loadModel("assets/guitars.obj", ".obj");
+    basketball = await loadModel("assets/basketball.obj", ".obj");
     couch = await loadModel("assets/couch.obj", ".obj");
     guitarbass = await loadModel("assets/guitarbass.obj", ".obj");
     guitarbassTexture = await loadImage("assets/BassLP_Material_BaseColor.png");
@@ -120,6 +123,8 @@ async function setup() {
     //In blender, there is a similar setting such as "Depth" which limits how much of a model you can see within your scene before it is "covered in grey" -> easier to visualize and shown in journal
     perspective(PI / 3, width / height, 1, 10000);
 
+    loaded = true; //means all models are ready and draW() can start drawing the models
+
 }
 
 
@@ -128,14 +133,7 @@ async function setup() {
 */
 function draw() {
     background(30);
-    if (!room) return; //skip drawing until the model has finished loading
-    if (!rug1) return;
-    if (!rug2) return;
-    if (!rug3) return;
-    if (!roomdetails) return;
-    if (!carbed) return;
-    if (!skateboards) return;
-    if (!postersframe) return;
+    if (!loaded) return; //skip drawing until the model has finished loading
 
     orbitControl(); //allows me to drag, scroll, and pan around the 3D space
     ambientLight(60);
@@ -156,7 +154,7 @@ function draw() {
     //ROOM
     model(room);
     model(roomdetails);
-    model(roommoredetails)
+    model(roommoredetails);
 
     //FLOOR RUGS
     model(rug1);
@@ -178,17 +176,17 @@ function draw() {
     model(postersframe);
 
     push();
-    texture(poster1Texture)
+    texture(poster1Texture);
     model(posterface1);
     pop();
 
     push();
-    texture(poster2Texture)
+    texture(poster2Texture);
     model(posterface2);
     pop();
 
     push();
-    texture(poster3Texture)
+    texture(poster3Texture);
     model(posterface3);
     pop();
     
@@ -201,27 +199,27 @@ function draw() {
     model(couch);
 
     push();
-    texture(guitarbassTexture)
+    texture(guitarbassTexture);
     model(guitarbass);
     pop();
 
     push();
-    texture(guitaraddsTexture)
+    texture(guitaraddsTexture);
     model(guitaradds);
     pop();
 
     push();
-    texture(ampTexture)
+    texture(ampTexture);
     model(amp);
     pop();
 
     push();
-    texture(water1Texture)
+    texture(water1Texture);
     model(water1);
     pop();
 
     push();
-    texture(water2Texture)
+    texture(water2Texture);
     model(water2);
     pop();
 
@@ -229,4 +227,5 @@ function draw() {
 
 function windowResized() {
     resizeCanvas(windowWidth, windowHeight);
+    perspective(PI / 3, width / height, 1, 10000); //keeps the view from stretching after a resize
 }
