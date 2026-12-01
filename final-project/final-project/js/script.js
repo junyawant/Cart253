@@ -313,6 +313,18 @@ function findClickedObject(){
         }
     }
 }
+
+    //checks: is the mouse inside this object's area on the screen?
+    if (mouseX > left && mouseX < right && mouseY > top && mouseY < bottom) {
+        const area = (right - left) * (bottom - top);
+        if (area < bestArea) {
+            bestArea = area;
+            best = 1;
+            }
+        }
+    }
+    return best; //-1 means nothing was clicked
+}
 function windowResized() {
     resizeCanvas(windowWidth, windowHeight);
     perspective(PI / 3, width / height, 1, 10000); //keeps the view from stretching after a resize
