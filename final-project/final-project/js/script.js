@@ -1,6 +1,6 @@
 /**
- * Title of Project
- * Author Name
+ * Whats her Story?
+ * Erica Galvez
  * 
  * HOW EMBARRASSING! I HAVE NO DESCRIPTION OF MY PROJECT!
  * PLEASE REMOVE A GRADE FROM MY WORK IF IT'S GRADED!
@@ -121,6 +121,7 @@ async function setup() {
     //In blender, there is a similar setting such as "Depth" which limits how much of a model you can see within your scene before it is "covered in grey" -> easier to visualize and shown in journal
     perspective(PI / 3, width / height, 1, 10000);
     buildInteractables();
+    buildTextPanel();
     loaded = true; //means all models are ready and draW() can start drawing the models
 
 }
@@ -155,6 +156,9 @@ function buildInteractables() {
     { model: basketball, tex: null,
         text: "PLACEHOLDER"}
     ];
+    for (const o of interactables) {
+        findBox(o);
+    }
 }
 
 //finds smallest box around a model (while checking its points, so that the sketch knows how big the object is and where it sits in my scene)
@@ -164,9 +168,9 @@ function findBox(o) {
     //Infinity = bigger than any real number
     // User later to draw an outline around the models and checks if they are clicked
 
-    o.x1 = Infinity; o.x2 = Infinity; //smallest + biggest x
-    o.y1 = Infinity; o.y2 = Infinity; //smallest + biggest y
-    o.z1 = Infinity; o.z2 = Infinity; //smallest + biggest z
+    o.x1 = Infinity; o.x2 = -Infinity; //smallest + biggest x
+    o.y1 = Infinity; o.y2 = -Infinity; //smallest + biggest y
+    o.z1 = Infinity; o.z2 = -Infinity; //smallest + biggest z
 
     for (const v of o.model.vertices) {
         o.x1 = min(o.x1, v.x); o.x2 = max(o.x2, v.x);
@@ -198,7 +202,7 @@ function updatePanel() {
     if (selectedIndex < 0) {
         panel.hide();
     } else {
-        bodyText.html(interactables, [selectedIndex].text) //yet another p5 reference with the save
+        bodyText.html(interactables[selectedIndex].text); //yet another p5 reference with the save
         panel.show();
     }
 }
@@ -305,6 +309,10 @@ function draw() {
     model(water2);
     pop();
 
+    if (selectedIndex >= 0) {
+        drawOutline(interactables[selectedIndex]);
+    }
+
 }
 //This function creates the outline around the models for a better view of what you are interacting with in my scene
 function drawOutline(o) {
@@ -315,7 +323,7 @@ function drawOutline(o) {
     noFill();
     stroke(255, 210, 60);
     strokeWeight(3);    
-    box(o.x2 - o.x1 + padding, o.y2 - o.y1 + padding, o.x2 - o.x1 + padding);
+    box(o.x2 - o.x1 + padding, o.y2 - o.y1 + padding, o.z2 - o.z1 + padding);
     pop();
 }
 
@@ -330,9 +338,9 @@ function findClickedObject(){
         const o = interactables[i];
 
         let left = Infinity
-        let right = Infinity
+        let right = -Infinity
         let top = Infinity
-        let bottom = Infinity
+        let bottom = -Infinity
 
         for (const x of [o.x1, o.x2]) {
             for (const y of [o.y1, o.y2]) { 
@@ -370,6 +378,13 @@ function mouseReleased() {
     //only count it as a click if the mouse barely moved (otherwise it means the user was dragging around the mouse to look around the scene)
     if (dist (mouseX, mouseY, pressX, pressY) < 5) {
         clicked = true;
+    }
+}
+
+function keyPressed() {
+    if (keyCode === ESCAPE) {
+        selectedIndex = -1;
+        updatePanel();
     }
 }
 
