@@ -19,6 +19,7 @@
 //FOR GENERAL ROOM
 let room; //blend file with just the walls, furniture, roof, floor
 let roomdetails; //blend file with decorations
+let roommoredetails;
 
 //FOR DECORATION
 let postersframe;
@@ -43,6 +44,7 @@ let rugTexture; //only used if the texture doesnt show
 //INTERACTABLE MODELS
 let carbed;
 let skateboards;
+let guitars;
 
 async function setup() {
     createCanvas(windowWidth, windowHeight, WEBGL);
@@ -55,6 +57,7 @@ async function setup() {
     //UNINTERACTABLE MODELS
     room = await loadModel("assets/noninteractable.obj", ".obj");
     roomdetails = await loadModel("assets/roomdetailsnoninteract.obj", ".obj");
+    roommoredetails = await loadModel("assets/roommoredetails.obj", ".obj");
     rug1 = await loadModel("assets/rug1.obj", ".obj");
     rug2 = await loadModel("assets/rug2.obj", ".obj");
     rug3 = await loadModel("assets/rug3.obj", ".obj");
@@ -74,6 +77,7 @@ async function setup() {
     //INTERACTABLE MODELS
     carbed = await loadModel("assets/carbed.obj", ".obj");
     skateboards = await loadModel("assets/skateboards.obj", ".obj");
+    guitars = await loadModel("assets/guitars.obj", ".obj");
 
 
 
@@ -118,6 +122,7 @@ function draw() {
     //ROOM
     model(room);
     model(roomdetails);
+    model(roommoredetails)
 
     //FLOOR RUGS
     model(rug1);
@@ -153,6 +158,7 @@ function draw() {
     //INTERACTABLE
     model(carbed);
     model(skateboards);
+    model(guitars);
 
 }
 

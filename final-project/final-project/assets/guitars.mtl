@@ -1,0 +1,475 @@
+# Blender 5.2.3 LTS MTL File: 'individualroom.blend'
+# www.blender.org
+
+newmtl Material.185
+Kd 0.449192 0.218732 0.000000
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Pr 0.500000
+Pm 0.010000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl wire_012012012.002
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd guitar/textures/wire_012012012_Base_Color.png
+map_Pm C:/Users/hafiz/Documents/Allegorithmic/Substance Painter/export/gitar/wire_012012012_Metallic.png
+map_Pr C:/Users/hafiz/Documents/Allegorithmic/Substance Painter/export/gitar/wire_012012012_Roughness.png
+map_Bump -bm 1.000000 C:/Users/hafiz/Documents/Allegorithmic/Substance Painter/export/gitar/wire_012012012_Normal.png
+
+newmtl wire_022022022.002
+Kd 0.325077 0.325077 0.325077
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Pr 0.696857
+Pm 0.010000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl wire_031031031.002
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd guitar/textures/wire_031031031_Base_Color.png
+map_Pm guitar/textures/wire_031031031_Metallic.png
+map_Pr guitar/textures/wire_031031031_Roughness.png
+map_Bump -bm 1.000000 C:/Users/hafiz/Documents/Allegorithmic/Substance Painter/export/gitar/wire_031031031_Normal.png
+
+newmtl wire_032032032.002
+Kd 0.389297 0.389297 0.389297
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Pr 0.696857
+Pm 0.010000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl wire_034034034.002
+Kd 0.400662 0.400662 0.400662
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Pr 0.696857
+Pm 0.010000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl wire_042042042.002
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd guitar/textures/wire_042042042_Base_Color.png
+map_Pm C:/Users/hafiz/Documents/Allegorithmic/Substance Painter/export/gitar/wire_042042042_Metallic.png
+map_Pr C:/Users/hafiz/Documents/Allegorithmic/Substance Painter/export/gitar/wire_042042042_Roughness.png
+map_Bump -bm 1.000000 C:/Users/hafiz/Documents/Allegorithmic/Substance Painter/export/gitar/wire_042042042_Normal.png
+
+newmtl wire_049049049.002
+Kd 0.475611 0.475611 0.475611
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Pr 0.696857
+Pm 0.010000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl wire_055033004.001
+Kd 0.501773 0.395030 0.131802
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Pr 0.696857
+Pm 0.010000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl wire_060026004.001
+Kd 0.522329 0.352474 0.131802
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Pr 0.696857
+Pm 0.010000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl wire_062062062.002
+Kd 0.530271 0.530271 0.530271
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Pr 0.500000
+Pm 0.010000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl wire_080080080.001
+Kd 0.595851 0.595851 0.595851
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Pr 0.696857
+Pm 0.010000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl wire_085085085.001
+Kd 0.612501 0.612501 0.612501
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Pr 0.696857
+Pm 0.010000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl wire_099030008.001
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd guitar/textures/wire_099030008_Base_Color.png
+map_Pm guitar/textures/wire_099030008_Metallic.png
+map_Pr guitar/textures/wire_099030008_Roughness.png
+map_Bump -bm 1.000000 C:/Users/hafiz/Documents/Allegorithmic/Substance Painter/export/gitar/wire_099030008_Normal.png
+
+newmtl wire_099099099.002
+Kd 0.656282 0.656282 0.656282
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Pr 0.696857
+Pm 0.010000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl wire_104104104.001
+Kd 0.671036 0.671036 0.671036
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Pr 0.696857
+Pm 0.010000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl wire_135006006.002
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd guitar/textures/wire_135006006_Base_Color.png
+map_Pm C:/Users/hafiz/Documents/Allegorithmic/Substance Painter/export/gitar/wire_135006006_Metallic.png
+map_Pr C:/Users/hafiz/Documents/Allegorithmic/Substance Painter/export/gitar/wire_135006006_Roughness.png
+map_Bump -bm 1.000000 C:/Users/hafiz/Documents/Allegorithmic/Substance Painter/export/gitar/wire_135006006_Normal.png
+
+newmtl wire_135059008.001
+Kd 0.754406 0.518301 0.194355
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Pr 0.696857
+Pm 0.010000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl wire_150150150.001
+Kd 0.790730 0.790730 0.790730
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Pr 0.696857
+Pm 0.010000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl wire_161161161.001
+Kd 0.816040 0.816040 0.816040
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Pr 0.696857
+Pm 0.010000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl wire_166166166.002
+Kd 0.827211 0.827211 0.827211
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Pr 0.696857
+Pm 0.010000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl wire_176176176.001
+Kd 0.848978 0.848978 0.848978
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Pr 0.696857
+Pm 0.010000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl wire_188188188.002
+Kd 0.874166 0.874166 0.874166
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Pr 0.500000
+Pm 0.010000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl wire_205144094.002
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd guitar/textures/wire_205144094_Base_Color.png
+map_Pm C:/Users/hafiz/Documents/Allegorithmic/Substance Painter/export/gitar/wire_205144094_Metallic.png
+map_Pr C:/Users/hafiz/Documents/Allegorithmic/Substance Painter/export/gitar/wire_205144094_Roughness.png
+map_Bump -bm 1.000000 C:/Users/hafiz/Documents/Allegorithmic/Substance Painter/export/gitar/wire_205144094_Normal.png
+
+newmtl wire_205205205.002
+Kd 0.908293 0.908293 0.908293
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Pr 0.500000
+Pm 0.010000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl wire_216121058.002
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd guitar/textures/wire_216121058_Base_Color.png
+map_Pm guitar/textures/wire_216121058_Metallic.png
+map_Pr C:/Users/hafiz/Documents/Allegorithmic/Substance Painter/export/gitar/wire_216121058_Roughness.png
+map_Bump -bm 1.000000 guitar/textures/wire_216216216_Normal.png
+
+newmtl wire_216216216.002
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+map_Kd guitar/textures/wire_216216216_Base_Color.png
+map_Pm C:/Users/hafiz/Documents/Allegorithmic/Substance Painter/export/gitar/wire_216216216_Metallic.png
+map_Pr C:/Users/hafiz/Documents/Allegorithmic/Substance Painter/export/gitar/wire_216216216_Roughness.png
+map_Bump -bm 1.000000 C:/Users/hafiz/Documents/Allegorithmic/Substance Painter/export/gitar/wire_216216216_Normal.png
+
+newmtl wire_223223223.001
+Kd 0.942672 0.942672 0.942672
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Pr 0.696857
+Pm 0.010000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl wire_225143087.002
+Kd 0.946390 0.774056 0.619000
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Pr 0.696857
+Pm 0.010000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl wire_225225225.001
+Kd 0.946390 0.946390 0.946390
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Pr 0.696857
+Pm 0.010000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
+
+newmtl wire_255255255.002
+Kd 1.000000 1.000000 1.000000
+Ks 0.050000 0.050000 0.050000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+Pr 0.696857
+Pm 0.010000
+Ps 0.000000
+Pc 0.000000
+Pcr 0.030000
+aniso 0.000000
+anisor 0.000000
