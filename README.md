@@ -127,8 +127,8 @@ This section is dedicated to my prototypes and projects for CART 253 that will b
 
 # [Final Prototype](./final-project/final-project/README.md)
 ![whatsherstory](./final-project/final-project/assets/images/whatsherstory.png)
-[View Journal](./final-project/finals-journal.md)
-1. [View this project online](https://junyawant.github.io/Cart253//final-project/final-project/)
-2. [View the code for this project here](https://github.com/junyawant/Cart253/blob/main/final-project/final-project/js/script.js)
+1. [View Journal](./final-project/finals-journal.md)
+2. [View this project online](https://junyawant.github.io/Cart253//final-project/final-project/)
+3. [View the code for this project here](https://github.com/junyawant/Cart253/blob/main/final-project/final-project/js/script.js)
 
 

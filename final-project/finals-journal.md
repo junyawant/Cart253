@@ -75,4 +75,22 @@ The reason I decided to switch from my own personal models to equally combining 
 ![Screenshot from Blender](journalimages/loadingassets.png)
 ![Screenshot from Blender](journalimages/loadingassets1.png)
 
+![Screenshot from Blender](journalimages/almost1.png)
+![Screenshot from Blender](journalimages/almost2.png)
+![Screenshot from Blender](journalimages/almost3.png)
+![Screenshot from Blender](journalimages/load1.png)
+![Screenshot from Blender](journalimages/load2.png)
+![Screenshot from Blender](journalimages/load3.png)
+![Screenshot from Blender](journalimages/load4.png)
+![Screenshot from Blender](journalimages/nearfinished.png)
+![Screenshot from Blender](journalimages/poster.png)
+![Screenshot from Blender](journalimages/posterissue.png)
+![Screenshot from Blender](journalimages/prog1.png)
+![Screenshot from Blender](journalimages/prog2.png)
+![Screenshot from Blender](journalimages/prog3.png)
+![Screenshot from Blender](journalimages/sat1.png)
+![Screenshot from Blender](journalimages/sat2.png)
+
+
+
 
