@@ -272,6 +272,18 @@ function draw() {
 
 }
 
+function drawOutline(o) {
+    const padding = 0.05; //this makes it so that the box is slightly bigger than the object (blender)
+
+    push();
+    translate((o.x1 + o.x2) / 2, (o.y1 + o.y2) / 2, (o.z1 + o.z2) / 2); //move to the middle of the object
+    noFill();
+    stroke(255, 210, 60);
+    strokeWeight(3);
+    box(o.x2 - o.x1 + padding, o.y2 - o.y1 + padding, o.x2 - o.x1 + padding);
+    pop();
+}
+
 function windowResized() {
     resizeCanvas(windowWidth, windowHeight);
     perspective(PI / 3, width / height, 1, 10000); //keeps the view from stretching after a resize
