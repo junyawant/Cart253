@@ -20,6 +20,25 @@ Heavily inspired by games such as: Life is Strange, Marie's Rom
 ![Screenshot from Google](journalimages/chloeroom.webp)
 ![Screenshot from Google](journalimages/marieroom.jpg)
 
+## Useful Links
+
+Videos that helped me throughout my process.
+
+### Inspiring
+Videos found a long time ago in search for an assignment in college. (Youtube Folder Titled: CODING WITH P5: GENERAL FOLDER)
+
+- [I made a first person shooter in p5js](https://www.youtube.com/watch?v=TUWqnysLM70&list=PLi2bWDU8Pd3hzqXFZp06W4wOwptEKf7qz)
+- [Player Movement with Adjustable Follow Camera in p5js](https://www.youtube.com/watch?v=l-uSAAgztx4&list=PLi2bWDU8Pd3hzqXFZp06W4wOwptEKf7qz&index=10)
+- [Eng I created a video game w p5.js coding for the first time! "The Dream Gallery" | p5.js beginner](https://www.youtube.com/watch?v=Ba8D6pMA1p8&list=PLi2bWDU8Pd3gUFVKf-uuVptEbY-UcUrpP)
+
+
+### Tutorials
+- [Loading Blender models into p5js workflow](https://www.youtube.com/watch?v=sFk55JGUTr4)
+- [Demo 15 | p5.js | Loading Models](https://www.youtube.com/watch?v=YM2TK4_5yFc)
+- [18.7: Loading OBJ Model - WebGL and p5.js Tutorial](https://www.youtube.com/watch?v=FUI7HEEz9B0&list=PLi2bWDU8Pd3gUFVKf-uuVptEbY-UcUrpP&index=13)
+- [3D Transform Controls in p5js (p5-gizmo tutorial)](https://www.youtube.com/watch?v=jutGtBIE6kk&list=PLi2bWDU8Pd3gUFVKf-uuVptEbY-UcUrpP&index=12)
+- [How to Code a 4D World from Scratch with P5js](https://www.youtube.com/watch?v=xl6N4HDnQHY&list=PLi2bWDU8Pd3iPkhiIGGQQfariM7UxKIzM&index=2)
+
 ## DOCUMENTATION/PROCESS
 
 ### WEEK 1 PROGRESS
