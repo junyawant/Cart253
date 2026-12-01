@@ -298,6 +298,19 @@ function findClickedObject(){
         let right = Infinity
         let top = Infinity
         let bottom = Infinity
+
+        for (const x of [o.x1, o.x2]) {
+            for (const y of [o.y1, o.y2]) { 
+                for (const z of [o.z1, o.z2]) {
+                    //worldtoscreen (reference page) = converts 3D world coordinates to 2D
+                    //bascially, turning a corner into a 2D screen position
+                    const p = worldToScreen(x, y, z); //where this corner appears on screen
+
+                    left = min(left, p.x);
+                    right = max (right, p.x);
+                    top = min (top, p.y);
+                    bottom = max(bottom, p.y);
+        }
     }
 }
 function windowResized() {
