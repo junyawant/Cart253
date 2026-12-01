@@ -271,7 +271,7 @@ function draw() {
     pop();
 
 }
-
+//This function creates the outline around the models for a better view of what you are interacting with in my scene
 function drawOutline(o) {
     const padding = 0.05; //this makes it so that the box is slightly bigger than the object (blender)
 
@@ -279,11 +279,27 @@ function drawOutline(o) {
     translate((o.x1 + o.x2) / 2, (o.y1 + o.y2) / 2, (o.z1 + o.z2) / 2); //move to the middle of the object
     noFill();
     stroke(255, 210, 60);
-    strokeWeight(3);
+    strokeWeight(3);    
     box(o.x2 - o.x1 + padding, o.y2 - o.y1 + padding, o.x2 - o.x1 + padding);
     pop();
 }
 
+//This function checks: which object is under the mouse rn? 
+// Basically makes the object's "3D box" into a flat rectangle, then checks if the mouse is inside said rectangle
+function findClickedObject(){
+    //position in the interactbles list of the best match of what model clicked
+    let best = -1;
+    //the size of the best match's rectangle/outline (starts at infinity so that any real rectangle is smaller + replaces it)
+    let bestArea = Infinity;
+    for (let i = 0; i < interactables.length; i++) {
+        const o = interactables[i];
+
+        let left = Infinity
+        let right = Infinity
+        let top = Infinity
+        let bottom = Infinity
+    }
+}
 function windowResized() {
     resizeCanvas(windowWidth, windowHeight);
     perspective(PI / 3, width / height, 1, 10000); //keeps the view from stretching after a resize
