@@ -53,6 +53,7 @@ let tv;
 let ac;
 let paperstacks;
 let gaminglaptop;
+let shinx, shinxTexture;
 
 //Becomes true once every model + image finishes loading
 let loaded = false;
@@ -120,8 +121,8 @@ async function setup() {
     ac = await loadModel("assets/ac.obj", ".obj");
     paperstacks = await loadModel("assets/paperstacks.obj", ".obj");
     gaminglaptop = await loadModel("assets/gaminglaptop.obj", ".obj");
-
-
+    shinx = await loadModel("assets/shinx.obj", ".obj");
+    shinxTexture = await loadImage("assets/Shinx.png");
 
 
     //This adds some sort of "Camera clipping"
@@ -189,6 +190,11 @@ function buildInteractables() {
 
         {
             model: ac, tex: null,
+            text: "PLACEHOLDER."
+        },
+
+        {
+            model: shinx, tex: shinxTexture,
             text: "PLACEHOLDER."
         },
 
@@ -353,6 +359,10 @@ function draw() {
     model(water2);
     pop();
 
+    push();
+    texture(shinxTexture);
+    model(shinx);
+    pop();
 
 
     if (selectedIndex >= 0) {
