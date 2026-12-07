@@ -74,7 +74,7 @@ async function setup() {
     //UNINTERACTABLE MODELS
     //GENERAL ROOM
     room = await loadModel("assets/noninteractable.obj", ".obj");
-    roomdetails = await loadModel("assets/roomdetails.obj", ".obj");
+    roomdetails = await loadModel("assets/roomdetailsfail.obj", ".obj");
     roommoredetails = await loadModel("assets/roommoredetails.obj", ".obj");
 
     // DECORATION
