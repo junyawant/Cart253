@@ -50,6 +50,9 @@ let guitarbass, guitarbassTexture;
 let water1, water1Texture;
 let water2, water2Texture;
 let tv;
+let ac;
+let paperstacks;
+let gaminglaptop;
 
 //Becomes true once every model + image finishes loading
 let loaded = false;
@@ -114,6 +117,10 @@ async function setup() {
     water2 = await loadModel("assets/water2.obj", ".obj");
     water2Texture = await loadImage("assets/Big_Bottle_BaseColor.png");
     tv = await loadModel("assets/tv.obj", ".obj");
+    ac = await loadModel("assets/ac.obj", ".obj");
+    paperstacks = await loadModel("assets/paperstacks.obj", ".obj");
+    gaminglaptop = await loadModel("assets/gaminglaptop.obj", ".obj");
+
 
 
 
@@ -168,6 +175,21 @@ function buildInteractables() {
         {
             model: water1, tex: water1Texture,
             text: "The story behind this water dispenser is actually quite ironic. I had a habit of forgetting to drink water back when I was younger, so my dad got it thinking it would somewhat motivate me to drink more since I didnt have to go in the fridge to get the water pitcher. Yeah.. so now it stays in the kitchen since I was emptying the water tank too often on my own."
+        },
+
+        {
+            model: paperstacks, tex: paperstacksTexture,
+            text: "PLACEHOLDER."
+        },
+
+         {
+            model: gaminglaptop, tex: null,
+            text: "PLACEHOLDER."
+        },
+
+        {
+            model: ac, tex: null,
+            text: "PLACEHOLDER."
         },
 
         {
@@ -302,6 +324,9 @@ function draw() {
     model(tv);
     model(basketball);
     model(couch);
+    model(ac);
+    model(paperstacks);
+    model(gaminglaptop);
 
     push();
     texture(guitarbassTexture);
@@ -327,6 +352,8 @@ function draw() {
     texture(water2Texture);
     model(water2);
     pop();
+
+
 
     if (selectedIndex >= 0) {
         drawOutline(interactables[selectedIndex]);
