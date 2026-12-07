@@ -166,13 +166,13 @@ map_refl F:/Documentos Importantes/3D - TODO/1- Mis Mejores 3D y Renders/Hechos 
 map_Bump -bm 1.000000 F:/Documentos Importantes/3D - TODO/1- Mis Mejores 3D y Renders/Hechos en Substance Painter/Refrigerador de bebidas/Texturas/Normal.png
 
 newmtl Controller
-Ka 0.010000 0.010000 0.010000
-Kd 0.906332 0.906332 0.906332
-Ks 0.050000 0.050000 0.050000
+Ka 1.000000 1.000000 1.000000
+Kd 0.904661 0.904661 0.904661
+Ks 0.500000 0.500000 0.500000
 Ke 0.000000 0.000000 0.000000
 Ni 1.500000
 d 1.000000
-illum 3
+illum 2
 map_Ns nintendo-wii-with-controller/source/Blender/Proyectos/Wii/Textures/Controller_low_Material.001_Roughness.png
 map_refl nintendo-wii-with-controller/source/Blender/Proyectos/Wii/Textures/Controller_low_Material.001_Metallic.png
 map_Bump -bm 1.000000 nintendo-wii-with-controller/source/Blender/Proyectos/Wii/Textures/Controller_low_Material.001_Normal.png
@@ -269,23 +269,13 @@ illum 3
 
 newmtl Default
 Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
+Ka 1.000000 1.000000 1.000000
+Kd 0.054480 0.054480 0.054480
+Ks 0.500000 0.500000 0.500000
 Ke 0.000000 0.000000 0.000000
 Ni 1.500000
 d 1.000000
-illum 3
-
-newmtl Default.001
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
+illum 2
 
 newmtl Door
 Ns 250.000000
@@ -320,7 +310,7 @@ illum 3
 newmtl File01
 Ns 96.078453
 Ka 0.010000 0.010000 0.010000
-Kd 0.640000 0.640000 0.640000
+Kd 0.456411 0.558341 0.775822
 Ks 0.050000 0.050000 0.050000
 Ke 0.000000 0.000000 0.000000
 Ni 1.000000
@@ -330,7 +320,7 @@ illum 3
 newmtl File02
 Ns 96.078453
 Ka 0.010000 0.010000 0.010000
-Kd 0.640000 0.640000 0.640000
+Kd 0.010960 0.010960 0.010960
 Ks 0.050000 0.050000 0.050000
 Ke 0.000000 0.000000 0.000000
 Ni 1.000000
@@ -340,7 +330,7 @@ illum 3
 newmtl File03
 Ns 96.078453
 Ka 0.010000 0.010000 0.010000
-Kd 0.640000 0.640000 0.640000
+Kd 0.029557 0.029557 0.029557
 Ks 0.050000 0.050000 0.050000
 Ke 0.000000 0.000000 0.000000
 Ni 1.000000
@@ -350,7 +340,7 @@ illum 3
 newmtl File04
 Ns 96.078453
 Ka 0.010000 0.010000 0.010000
-Kd 0.640000 0.640000 0.640000
+Kd 0.029557 0.029557 0.029557
 Ks 0.050000 0.050000 0.050000
 Ke 0.000000 0.000000 0.000000
 Ni 1.000000
@@ -360,7 +350,7 @@ illum 3
 newmtl File_Stand
 Ns 39.999996
 Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
+Kd 0.068478 0.068478 0.068478
 Ks 0.050000 0.050000 0.050000
 Ke 0.000000 0.000000 0.000000
 Ni 1.000000
@@ -369,13 +359,13 @@ illum 3
 
 newmtl Games
 Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.000000 0.000000 0.000000
-Ks 0.050000 0.050000 0.050000
+Ka 1.000000 1.000000 1.000000
+Kd 0.052861 0.127438 0.212231
+Ks 0.500000 0.500000 0.500000
 Ke 0.000000 0.000000 0.000000
-Ni 1.520000
+Ni 1.500000
 d 1.000000
-illum 3
+illum 2
 
 newmtl GamingTableSurface
 Ns 250.000000
@@ -407,20 +397,10 @@ Ni 1.500000
 d 1.000000
 illum 3
 
-newmtl MEMORY_DA
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-
 newmtl M_PS2_Body
 Ns 39.999996
 Ka 0.010000 0.010000 0.010000
-Kd 0.231373 0.231373 0.231373
+Kd 0.004777 0.004777 0.004777
 Ks 0.050000 0.050000 0.050000
 Ke 0.000000 0.000000 0.000000
 Ni 1.500000
@@ -430,7 +410,7 @@ illum 3
 newmtl M_PS2_Details
 Ns 39.999996
 Ka 0.010000 0.010000 0.010000
-Kd 0.588235 0.588235 0.588235
+Kd 0.022174 0.022174 0.022174
 Ks 0.050000 0.050000 0.050000
 Ke 0.000000 0.000000 0.000000
 Ni 1.500000
@@ -1130,23 +1110,13 @@ illum 3
 
 newmtl MemoryCard
 Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
+Ka 1.000000 1.000000 1.000000
+Kd 0.155927 0.155927 0.155927
+Ks 0.500000 0.500000 0.500000
 Ke 0.000000 0.000000 0.000000
 Ni 1.500000
 d 1.000000
-illum 3
-
-newmtl MemoryCard.001
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
+illum 2
 
 newmtl NightStandFrame.001
 Ns 39.999996
@@ -1181,7 +1151,7 @@ illum 3
 newmtl Paper_Stack
 Ns 96.078453
 Ka 0.010000 0.010000 0.010000
-Kd 0.640000 0.640000 0.640000
+Kd 0.502887 0.502887 0.502887
 Ks 0.050000 0.050000 0.050000
 Ke 0.000000 0.000000 0.000000
 Ni 1.000000
@@ -1529,13 +1499,13 @@ d 1.000000
 illum 3
 
 newmtl Wii
-Ka 0.010000 0.010000 0.010000
-Kd 0.906332 0.906332 0.906332
-Ks 0.050000 0.050000 0.050000
+Ka 1.000000 1.000000 1.000000
+Kd 0.904661 0.904661 0.904661
+Ks 0.500000 0.500000 0.500000
 Ke 0.000000 0.000000 0.000000
 Ni 1.500000
 d 1.000000
-illum 3
+illum 2
 map_Ns nintendo-wii-with-controller/source/Blender/Proyectos/Wii/Textures/Wii_low_Material.002_Roughness.png
 map_refl nintendo-wii-with-controller/source/Blender/Proyectos/Wii/Textures/Wii_low_Material.002_Metallic.png
 map_Bump -bm 1.000000 nintendo-wii-with-controller/source/Blender/Proyectos/Wii/Textures/Wii_low_Material.002_Normal.png
@@ -1561,24 +1531,14 @@ d 1.000000
 illum 3
 
 newmtl base
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
-Ke 1.000000 1.000000 1.000000
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.141263 0.141263 0.141263
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
 Ni 1.500000
 d 1.000000
-illum 3
-
-newmtl base.001
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
-Ke 1.000000 1.000000 1.000000
-Ni 1.500000
-d 1.000000
-illum 3
+illum 2
 
 newmtl blinn7.001
 Ns 230.100571
@@ -1610,16 +1570,6 @@ Ni 1.500000
 d 1.000000
 illum 2
 
-newmtl body.001
-Ns 250.000000
-Ka 1.000000 1.000000 1.000000
-Kd 0.088483 0.088483 0.088483
-Ks 0.500000 0.500000 0.500000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 2
-
 newmtl box1
 Ns 250.000000
 Ka 0.010000 0.010000 0.010000
@@ -1640,85 +1590,25 @@ Ni 1.500000
 d 1.000000
 illum 3
 
-newmtl case_
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-
-newmtl case_2
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-
-newmtl case_2.001
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-
-newmtl case_3
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-
 newmtl case_4
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.059511 0.059511 0.059511
+Ks 0.500000 0.500000 0.500000
 Ke 0.000000 0.000000 0.000000
 Ni 1.500000
 d 1.000000
-illum 3
+illum 2
 
 newmtl case_4.001
 Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
+Ka 1.000000 1.000000 1.000000
+Kd 0.059511 0.059511 0.059511
+Ks 0.500000 0.500000 0.500000
 Ke 0.000000 0.000000 0.000000
 Ni 1.500000
 d 1.000000
-illum 3
-
-newmtl case_5
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-
-newmtl case_5.001
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
+illum 2
 
 newmtl cig1
 Ns 250.000000
@@ -1740,65 +1630,25 @@ Ni 1.500000
 d 1.000000
 illum 3
 
-newmtl cover
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-
-newmtl cover_2
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-
-newmtl cover_3
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-
 newmtl cover_4
 Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
+Ka 1.000000 1.000000 1.000000
+Kd 0.502887 0.502887 0.502887
+Ks 0.500000 0.500000 0.500000
 Ke 0.000000 0.000000 0.000000
 Ni 1.500000
 d 1.000000
-illum 3
+illum 2
 
 newmtl cover_4.001
 Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
+Ka 1.000000 1.000000 1.000000
+Kd 0.502887 0.502887 0.502887
+Ks 0.500000 0.500000 0.500000
 Ke 0.000000 0.000000 0.000000
 Ni 1.500000
 d 1.000000
-illum 3
-
-newmtl cover_5
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
+illum 2
 
 newmtl cuplary_albdeo_dirty
 Ns 250.000000
@@ -1810,119 +1660,15 @@ Ni 1.500000
 d 1.000000
 illum 3
 
-newmtl disk
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-
-newmtl disk.001
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-
-newmtl disk_2
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-
-newmtl disk_3
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-
-newmtl disk_4
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-
 newmtl disk_5
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
+Ns 76.281204
+Ka 1.000000 1.000000 1.000000
+Kd 0.023114 0.023114 0.023114
+Ks 0.500000 0.500000 0.500000
 Ke 0.000000 0.000000 0.000000
 Ni 1.500000
 d 1.000000
-illum 3
-
-newmtl disk_5.001
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-
-newmtl front_key
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-
-newmtl front_key.001
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-
-newmtl n_switch_1k_AC_adapter.002
-Ka 0.010000 0.010000 0.010000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-map_Kd nintendo-switch/textures/n_switch_1k_AC_adapter_Base_Color.png
-map_Ns nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_1k_AC_adapter_Roughness.png
-map_refl nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_1k_AC_adapter_Metallic.png
-map_Bump -bm 1.000000 nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_1k_AC_adapter_Normal_OpenGL.png
-
-newmtl n_switch_1k_AC_adapter.003
-Ka 0.010000 0.010000 0.010000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-map_Kd nintendo-switch/textures/n_switch_1k_AC_adapter_Base_Color.png
-map_Ns nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_1k_AC_adapter_Roughness.png
-map_refl nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_1k_AC_adapter_Metallic.png
-map_Bump -bm 1.000000 nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_1k_AC_adapter_Normal_OpenGL.png
+illum 2
 
 newmtl n_switch_1k_AC_adapter.004
 Ka 0.010000 0.010000 0.010000
@@ -1936,30 +1682,6 @@ map_Ns nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_sw
 map_refl nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_1k_AC_adapter_Metallic.png
 map_Bump -bm 1.000000 nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_1k_AC_adapter_Normal_OpenGL.png
 
-newmtl n_switch_1k_joi_con_straps.002
-Ka 0.010000 0.010000 0.010000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-map_Kd usedmodels/nintendo-switch/textures/n_switch_1k_joi_con_straps_Base_Color.png
-map_Ns nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_1k_joi_con straps_Roughness.png
-map_refl nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_1k_joi_con straps_Metallic.png
-map_Bump -bm 1.000000 nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_1k_joi_con straps_Normal_OpenGL.png
-
-newmtl n_switch_1k_joi_con_straps.003
-Ka 0.010000 0.010000 0.010000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-map_Kd usedmodels/nintendo-switch/textures/n_switch_1k_joi_con_straps_Base_Color.png
-map_Ns nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_1k_joi_con straps_Roughness.png
-map_refl nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_1k_joi_con straps_Metallic.png
-map_Bump -bm 1.000000 nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_1k_joi_con straps_Normal_OpenGL.png
-
 newmtl n_switch_1k_joi_con_straps.004
 Ka 0.010000 0.010000 0.010000
 Ks 0.050000 0.050000 0.050000
@@ -1971,30 +1693,6 @@ map_Kd usedmodels/nintendo-switch/textures/n_switch_1k_joi_con_straps_Base_Color
 map_Ns nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_1k_joi_con straps_Roughness.png
 map_refl nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_1k_joi_con straps_Metallic.png
 map_Bump -bm 1.000000 nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_1k_joi_con straps_Normal_OpenGL.png
-
-newmtl n_switch_2k_box.002
-Ka 0.010000 0.010000 0.010000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-map_Kd nintendo-switch/textures/n_switch_2k_box_Base_Color.png
-map_Ns nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_box_Roughness.png
-map_refl nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_box_Metallic.png
-map_Bump -bm 1.000000 nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_box_Normal_OpenGL.png
-
-newmtl n_switch_2k_box.003
-Ka 0.010000 0.010000 0.010000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-map_Kd nintendo-switch/textures/n_switch_2k_box_Base_Color.png
-map_Ns nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_box_Roughness.png
-map_refl nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_box_Metallic.png
-map_Bump -bm 1.000000 nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_box_Normal_OpenGL.png
 
 newmtl n_switch_2k_box.004
 Ka 0.010000 0.010000 0.010000
@@ -2008,30 +1706,6 @@ map_Ns nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_sw
 map_refl nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_box_Metallic.png
 map_Bump -bm 1.000000 nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_box_Normal_OpenGL.png
 
-newmtl n_switch_2k_console.002
-Ka 0.010000 0.010000 0.010000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-map_Kd usedmodels/nintendo-switch/textures/n_switch_2k_console_Base_Color.png
-map_Ns nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_console_Roughness.png
-map_refl nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_console_Metallic.png
-map_Bump -bm 1.000000 nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_console_Normal_OpenGL.png
-
-newmtl n_switch_2k_console.003
-Ka 0.010000 0.010000 0.010000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-map_Kd usedmodels/nintendo-switch/textures/n_switch_2k_console_Base_Color.png
-map_Ns nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_console_Roughness.png
-map_refl nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_console_Metallic.png
-map_Bump -bm 1.000000 nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_console_Normal_OpenGL.png
-
 newmtl n_switch_2k_console.004
 Ka 0.010000 0.010000 0.010000
 Ks 0.050000 0.050000 0.050000
@@ -2044,28 +1718,6 @@ map_Ns nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_sw
 map_refl nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_console_Metallic.png
 map_Bump -bm 1.000000 nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_console_Normal_OpenGL.png
 
-newmtl n_switch_2k_grip.002
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-map_Bump -bm 1.000000 nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_grip_Normal_OpenGL.png
-
-newmtl n_switch_2k_grip.003
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-map_Bump -bm 1.000000 nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_grip_Normal_OpenGL.png
-
 newmtl n_switch_2k_grip.004
 Ns 250.000000
 Ka 0.010000 0.010000 0.010000
@@ -2076,30 +1728,6 @@ Ni 1.500000
 d 1.000000
 illum 3
 map_Bump -bm 1.000000 nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_grip_Normal_OpenGL.png
-
-newmtl n_switch_2k_joi_con.003
-Ka 0.010000 0.010000 0.010000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-map_Kd usedmodels/nintendo-switch/textures/n_switch_2k_joi_con_Base_Color.png
-map_Ns nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_joi_con_Roughness.png
-map_refl nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_joi_con_Metallic.png
-map_Bump -bm 1.000000 nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_joi_con_Normal_OpenGL.png
-
-newmtl n_switch_2k_joi_con.004
-Ka 0.010000 0.010000 0.010000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-map_Kd usedmodels/nintendo-switch/textures/n_switch_2k_joi_con_Base_Color.png
-map_Ns nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_joi_con_Roughness.png
-map_refl nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_joi_con_Metallic.png
-map_Bump -bm 1.000000 nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_joi_con_Normal_OpenGL.png
 
 newmtl n_switch_2k_joi_con.005
 Ka 0.010000 0.010000 0.010000
@@ -2112,30 +1740,6 @@ map_Kd usedmodels/nintendo-switch/textures/n_switch_2k_joi_con_Base_Color.png
 map_Ns nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_joi_con_Roughness.png
 map_refl nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_joi_con_Metallic.png
 map_Bump -bm 1.000000 nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_2k_joi_con_Normal_OpenGL.png
-
-newmtl n_switch_4k_dock.002
-Ka 0.010000 0.010000 0.010000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-map_Kd usedmodels/nintendo-switch/textures/n_switch_4k_dock_Base_Color.png
-map_Ns nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_4k_dock_Roughness.png
-map_refl nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_4k_dock_Metallic.png
-map_Bump -bm 1.000000 nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_4k_dock_Normal_OpenGL.png
-
-newmtl n_switch_4k_dock.003
-Ka 0.010000 0.010000 0.010000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
-map_Kd usedmodels/nintendo-switch/textures/n_switch_4k_dock_Base_Color.png
-map_Ns nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_4k_dock_Roughness.png
-map_refl nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_4k_dock_Metallic.png
-map_Bump -bm 1.000000 nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switch/Textures/n_switch_4k_dock_Normal_OpenGL.png
 
 newmtl n_switch_4k_dock.004
 Ka 0.010000 0.010000 0.010000
@@ -2152,7 +1756,7 @@ map_Bump -bm 1.000000 nintendo-switch/source/Volumes/D1/Blender/ArtStation/Switc
 newmtl sony_psp
 Ns 63.117920
 Ka 0.010000 0.010000 0.010000
-Kd 0.500000 0.500000 0.500000
+Kd 0.008568 0.008568 0.008568
 Ks 0.050000 0.050000 0.050000
 Ke 0.000000 0.000000 0.000000
 Ni 1.500000
@@ -2161,20 +1765,10 @@ illum 3
 
 newmtl top_key
 Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
+Ka 1.000000 1.000000 1.000000
+Kd 0.014653 0.014653 0.014653
+Ks 0.500000 0.500000 0.500000
 Ke 0.000000 0.000000 0.000000
 Ni 1.500000
 d 1.000000
-illum 3
-
-newmtl top_key.001
-Ns 250.000000
-Ka 0.010000 0.010000 0.010000
-Kd 0.800000 0.800000 0.800000
-Ks 0.050000 0.050000 0.050000
-Ke 0.000000 0.000000 0.000000
-Ni 1.500000
-d 1.000000
-illum 3
+illum 2
