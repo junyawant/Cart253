@@ -100,7 +100,7 @@ async function setup() {
     //INTERACTABLE MODELS
     carbed = await loadModel("assets/carbed.obj", ".obj");
     skateboards = await loadModel("assets/skateboards.obj", ".obj");
-    guitars = await loadModel("assets/guitars.obj", ".obj");
+    guitars = await loadModel("assets/3guitars.obj", ".obj");
     basketball = await loadModel("assets/basketball.obj", ".obj");
     couch = await loadModel("assets/couch.obj", ".obj");
     guitarbass = await loadModel("assets/guitarbass.obj", ".obj");
