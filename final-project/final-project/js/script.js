@@ -118,11 +118,11 @@ async function setup() {
     water2 = await loadModel("assets/water2.obj", ".obj");
     water2Texture = await loadImage("assets/Big_Bottle_BaseColor.png");
     tv = await loadModel("assets/tv.obj", ".obj");
-    ac = await loadModel("assets/ac.obj", ".obj");
+    ac = await loadModel("assets/acunit.obj", ".obj");
     paperstacks = await loadModel("assets/paperstacks.obj", ".obj");
     gaminglaptop = await loadModel("assets/gaminglaptop.obj", ".obj");
     shinx = await loadModel("assets/shinx.obj", ".obj");
-    shinxTexture = await loadImage("assets/Shinx.png");
+    shinxTexture = await loadImage("assets/shinxtexture.png");
 
 
     //This adds some sort of "Camera clipping"
@@ -179,7 +179,7 @@ function buildInteractables() {
         },
 
         {
-            model: paperstacks, tex: paperstacksTexture,
+            model: paperstacks, tex: null,
             text: "PLACEHOLDER."
         },
 
