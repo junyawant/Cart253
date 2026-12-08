@@ -1,20 +1,20 @@
-# Blender 5.2.3 LTS MTL File: 'roomdetailsfail.blend'
+# Blender 5.2.3 LTS MTL File: 'allcolorattempt.blend'
 # www.blender.org
 
-newmtl Box.001
+newmtl Box
 Ns 96.078453
 Ka 0.010000 0.010000 0.010000
-Kd 0.119538 0.068478 0.040915
+Kd 0.640000 0.640000 0.640000
 Ks 0.050000 0.050000 0.050000
 Ke 0.000000 0.000000 0.000000
 Ni 1.000000
 d 1.000000
 illum 3
 
-newmtl Paper_Stack.002
+newmtl Paper_Stack
 Ns 96.078453
 Ka 0.010000 0.010000 0.010000
-Kd 0.498190 0.498190 0.498190
+Kd 0.640000 0.640000 0.640000
 Ks 0.050000 0.050000 0.050000
 Ke 0.000000 0.000000 0.000000
 Ni 1.000000

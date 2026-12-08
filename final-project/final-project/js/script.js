@@ -119,7 +119,7 @@ async function setup() {
     water2Texture = await loadImage("assets/Big_Bottle_BaseColor.png");
     tv = await loadModel("assets/tv.obj", ".obj");
     ac = await loadModel("assets/acunit.obj", ".obj");
-    paperstacks = await loadModel("assets/papaerstacks.obj", ".obj");
+    paperstacks = await loadModel("assets/paperstacks.obj", ".obj");
     gaminglaptop = await loadModel("assets/gaminglaptop.obj", ".obj");
     shinx = await loadModel("assets/shinx.obj", ".obj");
     shinxTexture = await loadImage("assets/shinxtexture.png");
