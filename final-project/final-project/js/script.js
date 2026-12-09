@@ -50,7 +50,7 @@ let couch;
 let guitarbass, guitarbassTexture;
 let water1, water1Texture;
 let water2, water2Texture;
-let tv;
+let tv, tvface, tvTexture;
 let ac;
 let paperstacks;
 let gaminglaptop;
@@ -123,6 +123,8 @@ async function setup() {
     water2 = await loadModel("assets/water2.obj", ".obj");
     water2Texture = await loadImage("assets/Big_Bottle_BaseColor.png");
     tv = await loadModel("assets/tv.obj", ".obj");
+    tvface = await loadModel("assets/tvface.obj", ".obj");
+    tvTexture = await loadImage("assets/tvscreen.jpg");
     ac = await loadModel("assets/acunit.obj", ".obj");
     paperstacks = await loadModel("assets/paperstacks.obj", ".obj");
     gaminglaptop = await loadModel("assets/gaminglaptop.obj", ".obj");
@@ -179,7 +181,7 @@ function buildInteractables() {
 
         {
             model: tv, tex: null,
-            text: "Ah yes, the good ol' tv. Played a bunch of PS4 back when I was in highschool. I use it to play console, watch or play on my switch. Fun fact, when I was first introduced to Zelda, I was given the game Skyward Sword to play. Never knew there was a setting to set your controls to play it normally until I watched a walkthrough video after almost beating the game. "
+            text: "Ah yes, the good ol' tv. (Image is flipped due to the difference in P5's direction orientations vs Blender). Played a bunch of PS4 back when I was in highschool. I use it to play console, watch or play on my switch. Fun fact, when I was first introduced to Zelda, I was given the game Skyward Sword to play. Never knew there was a setting to set your controls to play it normally until I watched a walkthrough video after almost beating the game. "
         },
 
         {
@@ -361,6 +363,11 @@ function draw() {
     model(cardboard);
     model(psone);
     model(pstwo);
+
+    push();
+    model(tvface);
+    texture(tvTexture);
+    pop();
 
     push();
     texture(guitarbassTexture);
