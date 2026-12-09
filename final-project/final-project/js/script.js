@@ -217,7 +217,7 @@ function buildInteractables() {
 
         {
             model: pstwo, tex: null,
-            text: "When the PlayStation 2 came out, I was so excited when my dad bought it. I remember spending hours playing games on it. An old basketball game (NBA Street), SSX, Ratchet and Clank, Sky Cooper and I LOVED Jax and Daxter. It was a great console for its time, and I still have some of the games from that era. All my other consoles dont stay in my room, mostly in the living room of my aparment or in my dad's room. I like to keep my room as a personal space for me to work on my projects, and play games on my laptop."
+            text: "When the PlayStation 2 came out, I was so excited when my dad bought it. I remember spending hours playing games on it. An old basketball game (NBA Street), SSX, Ratchet and Clank, Sky Cooper and I LOVED Jax and Daxter. It was a great console for its time, and I still have some of the games from that era. All my other consoles dont stay in my room, mostly in the living room of my aparment or in my dad's room."
         },
 
         {
