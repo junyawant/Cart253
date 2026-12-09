@@ -7,6 +7,7 @@
 
 - [View this project online](https://junyawant.github.io/Cart253//final-project/final-project/)
 - [View the code for this project here](https://github.com/junyawant/Cart253/blob/main/final-project/final-project/js/script.js)
+- [View the final presentation for this project here](https://canva.link/yo8lf2mvtua6ew4)
 
 ![whatsherstory](./assets/images/final1.png)
 ![whatsherstory](./assets/images/final2.png)
