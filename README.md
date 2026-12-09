@@ -133,5 +133,6 @@ This section is dedicated to my prototypes and projects for CART 253 that will b
 1. [View Journal](./final-project/finals-journal.md)
 2. [View this project online](https://junyawant.github.io/Cart253//final-project/final-project/)
 3. [View the code for this project here](https://github.com/junyawant/Cart253/blob/main/final-project/final-project/js/script.js)
+4. [View my final presentation for this project here](https://canva.link/yo8lf2mvtua6ew4)
 
 
