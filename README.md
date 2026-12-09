@@ -8,6 +8,7 @@ Welcome to my CART 253 website. This is Erica Galvez's coursework space for the 
 
 - [Reflective Journal](journal.md)
 - [My Github](https://github.com/junyawant)
+- [My Final Project](./final-project/final-project/README.md)
 
 ## Projects + Prototypes
 
@@ -126,7 +127,9 @@ This section is dedicated to my prototypes and projects for CART 253 that will b
 
 
 # [Final Prototype](./final-project/final-project/README.md)
-![whatsherstory](./final-project/final-project/assets/images/whatsherstory.png)
+![whatsherstory](./final-project/final-project/assets/images/final1.png)
+![whatsherstory](./final-project/final-project/assets/images/final2.png)
+![whatsherstory](./final-project/final-project/assets/images/final3.png)
 1. [View Journal](./final-project/finals-journal.md)
 2. [View this project online](https://junyawant.github.io/Cart253//final-project/final-project/)
 3. [View the code for this project here](https://github.com/junyawant/Cart253/blob/main/final-project/final-project/js/script.js)

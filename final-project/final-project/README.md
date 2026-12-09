@@ -29,6 +29,9 @@ Use the Mouse for navigation
 - RMB to turn around in the scene
 - ESC to hide the panel text
 
+## Journal Progress
+Click [here](https://junyawant.github.io/Cart253/final-project/finals-journal.html) to see the progress and the steps made in order to execute this project.
+
 ## Attribution
 
 > - This project uses [p5.js](https://p5js.org).
