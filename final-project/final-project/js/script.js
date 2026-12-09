@@ -97,13 +97,13 @@ async function setup() {
 
     //POSTERS
     postersframe = await loadModel("assets/postersframe.obj", ".obj");
-    posterface1 = await loadModel("assets/poster1face.obj", ".obj");
+    posterface1 = await loadModel("assets/posterface1.obj", ".obj");
     poster1Texture = await loadImage("assets/bleachposter.jpg");
 
-    posterface2 = await loadModel("assets/poster2face.obj", ".obj");
+    posterface2 = await loadModel("assets/posterface2.obj", ".obj");
     poster2Texture = await loadImage("assets/avatarposter.jpg");
 
-    posterface3 = await loadModel("assets/poster3face.obj", ".obj");
+    posterface3 = await loadModel("assets/posterface3.obj", ".obj");
     poster3Texture = await loadImage("assets/narutoposter.jpg");
 
     //INTERACTABLE MODELS
