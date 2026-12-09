@@ -187,37 +187,37 @@ function buildInteractables() {
 
         {
             model: paperstacks, tex: null,
-            text: "PLACEHOLDER."
+            text: "Theres a whole section of my room where it's just a bunch of papers. Drawings from my students (I tutor math at the 6th grade level). Drafts, drawings of blender scenes that I would want to create in the future, and a bunch of papers from school. Basically my pile of creativity and education that just sits in my room. Studying is one of my favorite things to do, so I have a lot of papers that I just keep in my room."
         },
 
          {
             model: gaminglaptop, tex: null,
-            text: "PLACEHOLDER."
+            text: "Fun fact, everything I do is on this gaming laptop. From my blender scenes, models, my homework, my games. Everything happens on this computer. I've considered getting a gaming PC like other people, but find it more convenient to be able to bring laptop to class so that I can work on my projects anywhere, through the same device. I think I'm on this computer more than I should be. Probably more than my phone."
         },
 
         {
             model: ac, tex: null,
-            text: "PLACEHOLDER."
+            text: "I added this into my scene, but funny enough, I don't even have one in my room. For years, I've had the proposal of suggesting to put one in my room with my dad but we've never gotten around to doing it. My window is placed at a weird place. (Right above the front down of the apartment), so we've never gotten around to it or found a good alternative. In the summer, I just brace for the heat or stay somewhere that isn't my room."
         },
 
         {
             model: shinx, tex: shinxTexture,
-            text: "PLACEHOLDER."
+            text: "My favorite Pokemon is Luxray, but its hard to find merch for him, so I've compromised with Shinx. I just personally think he's cool. Pokemon has been a huge part of my life growing up, and I have nearly every game or have played a good amount of the Pokemon games. Recently, I've been playing Pokemon Scarlet, and I have to say, I think it's one of the best Pokemon games I've played in a while. (minus the starter pokemons, feel they could have been better) I love the open world aspect of it, and the new Pokemon designs are really cool."
         },
 
         {
             model: cardboard, tex: null,
-            text: "PLACEHOLDER."
+            text: "Since college, I've been using a lot of cardboard for my projects. So naturally, I gained the habit of collecting a good amount of them in my everyday life. I like to repurpose them and use them to my advantage for creative projects or for things at home. (For example, I created a box for my pokemon collections to sit in.) Cardboard is a really versatile material, which makes it easy to work with and relatively inexpensive."
         },
 
         {
             model: psone, tex: null,
-            text: "PLACEHOLDER."
+            text: "I remember having this PlayStation 1 when I was younger. I remember not understanding what it was for and how the games worked through it. Thankfully, I had an older brother who was a nerd and a gamer, along with my dad who introduced us to the world of gaming. The nostalgia of those gaming sessions is something I hold very close to my heart & cherish a lot."
         },
 
         {
             model: pstwo, tex: null,
-            text: "PLACEHOLDER."
+            text: "When the PlayStation 2 came out, I was so excited when my dad bought it. I remember spending hours playing games on it. An old basketball game (NBA Street), SSX, Ratchet and Clank, Sky Cooper and I LOVED Jax and Daxter. It was a great console for its time, and I still have some of the games from that era. All my other consoles dont stay in my room, mostly in the living room of my aparment or in my dad's room. I like to keep my room as a personal space for me to work on my projects, and play games on my laptop."
         },
 
         {
