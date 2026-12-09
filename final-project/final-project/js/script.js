@@ -20,6 +20,7 @@
 let room; //blend file with just the walls, furniture, roof, floor
 let roomdetails; //blend file with decorations
 let roommoredetails;
+let finaldetails; //blend file with more decorations (books, vinyls)
 
 //FOR DECORATION
 let postersframe;
@@ -83,6 +84,7 @@ async function setup() {
     room = await loadModel("assets/noninteractable.obj", ".obj");
     roomdetails = await loadModel("assets/roomdetails.obj", ".obj");
     roommoredetails = await loadModel("assets/roommoredetails.obj", ".obj");
+    finaldetails = await loadModel("assets/finaldetails.obj", ".obj");
 
     // DECORATION
     blindsandtable = await loadModel("assets/blindsandtable.obj", ".obj");
@@ -310,6 +312,7 @@ function draw() {
     model(room);
     model(roomdetails);
     model(roommoredetails);
+    model(finaldetails);
 
     //FLOOR RUGS
     model(rug1);
