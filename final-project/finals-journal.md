@@ -157,6 +157,36 @@ The screenshots below showcase my progress of slowly imported my models into the
 
 Where the project stands as of December 1st, 2026.
 
+## Progress Before Final Deadline
+
+So, It's the final push for this project. Because I've spent a good amount of time on the models itself and making sure they appear properly in the room, I've decided with keeping as many of the working features I already had the day of the showcase (LAST IN PERSON CLASS)
+
+Something that I've noticed and decided not to change is where the camera spawns the user (interacting with my project) in a weird area. The screenshot is typically what the screen displays once you first load the project in. I've decided to keep it that way, because it creates more of an element of surprise when people finally figure out their way to move and navigate around the room. (Gets them used to the controls and surprises them for what I've created in a 3D space)
+
+![Screenshot from Blender](journalimages/intro.png)
+
+Another issue I kept facing was when I had tried to fix some of my models. This was more of an error on my part in blender, and not in P5. Because colors project completely differently in P5 (Linear RGB), and Blender (Perceptual HSV), the colors projected on my scene would be way too dark or way too light, or the color would look weird under the lights. Below is an example with the gaming consoles and the fix that I settled for.
+
+![Screenshot from Blender](journalimages/bugs.png)
+![Screenshot from Blender](journalimages/fixe.png)
+
+Another issue I kept coming across was the display of my images for the TV screen and the posters above my wall. In blender, they had images set with the model but for some reason I couldnt figure out why they didn't show up on P5.js after some digging (within blender), I realized their UV (basically what helps with how an image is displayed in blender) was wrong. the box was not positioned properly onto the image. Essentially, my images WERE loading. They just werent placed in the right place when I had set and created them for my TV + posters. I've now resolved that issue and the images below show how they display in my P5 scene now.
+
+![Screenshot from Blender](journalimages/tvwork.png)
+![Screenshot from Blender](journalimages/posterwork.png)
+
+After all the bugs, fixes, the deleting and uploading of mulitple models + textures, I've finally finished my scene. I've added a good amount of new interactable objects along with their contexts and what they have to do with me as a person (relations to my childhood or my identity). The images below demonstrate how the scene now sits and the final version of my project. I had hoped to add music for more immersiveness but I figured my pc wouldnt take it well. (and I image the experience would be the same for those on less stronger computers)
+
+# Final Version of my Scene
+
+![Screenshot from Blender](journalimages/final1.png)
+![Screenshot from Blender](journalimages/final2.png)
+![Screenshot from Blender](journalimages/final3.png)
+
+Where the project stands as of December 8, 2026. The finalized
+
+
+
 
 
 
