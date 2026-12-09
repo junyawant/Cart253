@@ -56,6 +56,7 @@ let gaminglaptop;
 let shinx, shinxTexture;
 let cardboard;
 let psone;
+let pstwo;
 
 //Becomes true once every model + image finishes loading
 let loaded = false;
@@ -127,6 +128,7 @@ async function setup() {
     shinxTexture = await loadImage("assets/shinxtexture.png");
     cardboard = await loadModel("assets/cardboard.obj", ".obj");
     psone = await loadModel("assets/psone.obj", ".obj");
+    pstwo = await loadModel("assets/pstwo.obj", ".obj");
     
 
 
@@ -210,6 +212,11 @@ function buildInteractables() {
 
         {
             model: psone, tex: null,
+            text: "PLACEHOLDER."
+        },
+
+        {
+            model: pstwo, tex: null,
             text: "PLACEHOLDER."
         },
 
@@ -349,6 +356,8 @@ function draw() {
     model(paperstacks);
     model(gaminglaptop);
     model(cardboard);
+    model(psone);
+    model(pstwo);
 
     push();
     texture(guitarbassTexture);
